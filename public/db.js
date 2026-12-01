@@ -139,16 +139,16 @@ function buildAuthorBioHtml() {
       <div class="p-5 rounded-xl bg-surface-elevated border border-border">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-3">
           <div class="flex items-center gap-3.5">
-            <a href="/authors/admin-park/" class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0 font-heading-md text-sm font-bold text-primary no-underline" style="background: rgba(154, 168, 255, 0.14); border: 1px solid rgba(154, 168, 255, 0.32);">코중사</a>
+            <a href="/authors/admin-park" class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0 font-heading-md text-sm font-bold text-primary no-underline" style="background: rgba(154, 168, 255, 0.14); border: 1px solid rgba(154, 168, 255, 0.32);">코중사</a>
             <div>
               <div class="flex flex-wrap items-center gap-2">
-                <a href="/authors/admin-park/" class="font-heading-md text-base font-bold text-on-surface hover:text-primary no-underline">코중사</a>
+                <a href="/authors/admin-park" class="font-heading-md text-base font-bold text-on-surface hover:text-primary no-underline">코중사</a>
                 <span class="px-2 py-0.5 rounded-full font-label-sm text-[11px] font-bold dusk-badge-accent">현업 6년차 공인중개사</span>
               </div>
               <p class="text-xs text-muted mt-0.5">코중사 유튜브 채널 · 중개사 AI 클럽 커뮤니티 · 중개업 자동화 온라인 강의 운영</p>
             </div>
           </div>
-          <a href="/authors/admin-park/" class="text-xs font-bold text-primary hover:underline shrink-0">운영자 소개 및 전체 글 보기 →</a>
+          <a href="/authors/admin-park" class="text-xs font-bold text-primary hover:underline shrink-0">운영자 소개 및 전체 글 보기 →</a>
         </div>
         <p class="text-sm text-grey-600 leading-relaxed mb-3">
           현업 6년차 공인중개사로서 '코중사' 유튜브 채널과 '중개사 AI 클럽' 커뮤니티, 중개업 자동화 관련 온라인 강의를 운영하며 현업 중개사를 위한 AI·바이브 코딩 실무 가이드를 집필하고 있습니다.
@@ -190,13 +190,13 @@ async function loadConfig() {
   if (_config) return _config;
   let api = {}, file = {};
   try { const r = await fetch('/api/config'); if (r.ok) api = await r.json(); } catch (e) {}
-  try { const r = await fetch('config/git_config.json'); if (r.ok) file = await r.json(); } catch (e) {}
+  try { const r = await fetch('/config/git_config.json'); if (r.ok) file = await r.json(); } catch (e) {}
   const apiTok = String(api.github_token || '').trim();
   const fileTok = String(file.github_token || '').trim();
   _config = {
     github_token: (apiTok && apiTok !== 'YOUR_GITHUB_TOKEN') ? apiTok : fileTok,
-    github_owner: file.github_owner || '',
-    github_repo: file.github_repo || '',
+    github_owner: api.github_owner || file.github_owner || '',
+    github_repo: api.github_repo || file.github_repo || '',
     data_file_path: file.data_file_path || 'public/data/board.json',
     admin_password: api.admin_password || file.admin_password || 'admin1234'
   };
@@ -214,7 +214,7 @@ function requireAdmin() {
 async function _getFileData() {
   const cfg = await loadConfig();
   const tok = String(cfg.github_token || '').replace(/\s+/g, '');
-  if (!tok || tok === 'YOUR_GITHUB_TOKEN') return null;
+  if (!tok || tok === 'YOUR_GITHUB_TOKEN' || !cfg.github_owner || !cfg.github_repo) return null;
   const filePath = cfg.data_file_path || 'public/data/board.json';
   const url = `https://api.github.com/repos/${cfg.github_owner}/${cfg.github_repo}/contents/${filePath}`;
   const headers = { 'Accept': 'application/vnd.github+json', 'Authorization': 'token ' + tok };
@@ -248,14 +248,16 @@ const DEFAULT_POSTS = [
 ];
 
 async function getPosts() {
-  try {
-    const meta = await _getFileData();
-    if (meta && meta.content) {
-      const raw = atob(meta.content.replace(/\s/g, ''));
-      const decoded = decodeURIComponent(raw.split('').map(c => '%' + ('00' + c.charCodeAt(0).toString(16)).slice(-2)).join(''));
-      return JSON.parse(decoded);
-    }
-  } catch (e) {}
+  if (isAdmin()) {
+    try {
+      const meta = await _getFileData();
+      if (meta && meta.content) {
+        const raw = atob(meta.content.replace(/\s/g, ''));
+        const decoded = decodeURIComponent(raw.split('').map(c => '%' + ('00' + c.charCodeAt(0).toString(16)).slice(-2)).join(''));
+        return JSON.parse(decoded);
+      }
+    } catch (e) {}
+  }
 
   try {
     const r = await fetch('/data/board.json?v=' + Date.now());

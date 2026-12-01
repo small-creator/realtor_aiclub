@@ -71,7 +71,7 @@ body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; ba
       <a class="text-grey-600 font-medium hover:text-primary transition-colors" href="/">홈페이지</a>
       <a class="text-grey-600 font-medium hover:text-primary transition-colors" href="/about">소개</a>
       <a class="text-primary font-bold border-b-2 border-primary pb-1" href="/news">AI 뉴스 &amp; 팁</a>
-      <a class="text-grey-600 font-medium hover:text-primary transition-colors" href="/authors/admin-park/">운영자 소개</a>
+      <a class="text-grey-600 font-medium hover:text-primary transition-colors" href="/authors/admin-park">운영자 소개</a>
       <a class="text-grey-600 font-medium hover:text-primary transition-colors" href="/contact">문의</a>
     </div>
   </nav>
@@ -106,7 +106,7 @@ body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; ba
   </div>
   <div class="flex gap-lg flex-wrap justify-center text-sm">
     <a class="text-grey-600 hover:text-primary transition-colors" href="/about">소개</a>
-    <a class="text-grey-600 hover:text-primary transition-colors" href="/authors/admin-park/">운영자 소개</a>
+    <a class="text-grey-600 hover:text-primary transition-colors" href="/authors/admin-park">운영자 소개</a>
     <a class="text-grey-600 hover:text-primary transition-colors" href="/contact">문의</a>
     <a class="text-grey-600 hover:text-primary transition-colors font-medium" href="/privacy">개인정보처리방침</a>
   </div>
@@ -119,7 +119,7 @@ body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; ba
   <a class="flex flex-col items-center gap-1 text-primary font-bold min-w-[44px] min-h-[44px] justify-center" href="/news">
     <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">newspaper</span><span class="text-[10px]">소식</span>
   </a>
-  <a class="flex flex-col items-center gap-1 text-grey-600 min-w-[44px] min-h-[44px] justify-center" href="/authors/admin-park/">
+  <a class="flex flex-col items-center gap-1 text-grey-600 min-w-[44px] min-h-[44px] justify-center" href="/authors/admin-park">
     <span class="material-symbols-outlined">person</span><span class="text-[10px]">운영자</span>
   </a>
 </div>
@@ -129,10 +129,38 @@ body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; ba
 const params = new URLSearchParams(location.search);
 const postId = Number(params.get('id') || location.pathname.split('/').pop());
 
+function setupAdminActions(id) {
+  if (!isAdmin()) return;
+  const actions = document.getElementById('admin-actions');
+  actions.classList.remove('hidden');
+  actions.classList.add('flex');
+  document.getElementById('edit-btn').onclick = () => location.href = `/news-write?id=${id}`;
+  document.getElementById('delete-btn').onclick = async () => {
+    if (!confirm('이 게시글을 삭제하시겠습니까?')) return;
+    document.getElementById('delete-btn').disabled = true;
+    document.getElementById('delete-btn').textContent = '삭제 중...';
+    try {
+      await deletePost(id);
+      location.href = '/news';
+    } catch(e) {
+      alert('삭제 실패: ' + e.message);
+      document.getElementById('delete-btn').disabled = false;
+      document.getElementById('delete-btn').innerHTML = '<span class="material-symbols-outlined">delete</span>삭제';
+    }
+  };
+}
+
 async function init() {
+  const container = document.getElementById('post-container');
+  if (container && container.querySelector('h1')) {
+    if (postId && !document.title.startsWith('404')) {
+      setupAdminActions(postId);
+    }
+    return;
+  }
+
   const posts = await getPosts();
   const post = posts.find(p => p.id === postId);
-  const container = document.getElementById('post-container');
 
   if (!post) {
     container.innerHTML = '<div class="py-xl text-center text-muted font-body-md text-body-md">게시글을 찾을 수 없습니다.</div>';
@@ -156,7 +184,7 @@ async function init() {
       <time datetime="${escapeHtml(post.date||'')}" class="text-muted font-label-sm text-xs">작성일: ${escapeHtml(post.date||'')}</time>
       ${modifiedDateLabel ? `<span class="text-grey-700 text-xs">·</span><time datetime="${escapeHtml(modifiedDateLabel)}" class="text-primary font-label-sm text-xs font-medium">최종 수정일: ${escapeHtml(modifiedDateLabel)}</time>` : ''}
       <span class="text-grey-700 text-xs">·</span>
-      <a href="/authors/admin-park/" class="text-xs font-medium text-on-surface hover:text-primary no-underline">작성자: <strong>코중사</strong> (현업 6년차 공인중개사)</a>
+      <a href="/authors/admin-park" class="text-xs font-medium text-on-surface hover:text-primary no-underline">작성자: <strong>코중사</strong> (현업 6년차 공인중개사)</a>
     </div>
     <h1 class="font-display-hero text-2xl md:text-3xl text-on-surface mb-6 leading-snug font-bold">${escapeHtml(post.title||'')}</h1>
     <hr class="border-border mb-8">
@@ -189,10 +217,10 @@ async function init() {
     },
     "author": {
       "@type": "Person",
-      "@id": "https://realtor-aiclub-rosy.vercel.app/authors/admin-park/#person",
+      "@id": "https://realtor-aiclub-rosy.vercel.app/authors/admin-park#person",
       "name": "코중사",
       "jobTitle": "현업 6년차 공인중개사 · 중개사 AI 클럽 운영자",
-      "url": "https://realtor-aiclub-rosy.vercel.app/authors/admin-park/",
+      "url": "https://realtor-aiclub-rosy.vercel.app/authors/admin-park",
       "sameAs": [
         "https://www.youtube.com/channel/UCk6gvijn5opo3eFTrAyG9bA",
         "https://cafe.naver.com/airealtor",
@@ -274,25 +302,7 @@ async function init() {
   }
   script.text = JSON.stringify(schema);
 
-  if (isAdmin()) {
-    const actions = document.getElementById('admin-actions');
-    actions.classList.remove('hidden');
-    actions.classList.add('flex');
-    document.getElementById('edit-btn').onclick = () => location.href = `/news-write?id=${post.id}`;
-    document.getElementById('delete-btn').onclick = async () => {
-      if (!confirm('이 게시글을 삭제하시겠습니까?')) return;
-      document.getElementById('delete-btn').disabled = true;
-      document.getElementById('delete-btn').textContent = '삭제 중...';
-      try {
-        await deletePost(post.id);
-        location.href = '/news';
-      } catch(e) {
-        alert('삭제 실패: ' + e.message);
-        document.getElementById('delete-btn').disabled = false;
-        document.getElementById('delete-btn').innerHTML = '<span class="material-symbols-outlined">delete</span>삭제';
-      }
-    };
-  }
+  setupAdminActions(post.id);
 }
 
 init();

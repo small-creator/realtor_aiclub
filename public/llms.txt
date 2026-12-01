@@ -8,7 +8,7 @@
 - [Program Vault](https://realtor-aiclub-rosy.vercel.app/#vault) → [vault.md](https://realtor-aiclub-rosy.vercel.app/docs/vault.md): Comprehensive inventory of functional real estate automation programs in the Secret Vault.
 - [Joining Guide](https://realtor-aiclub-rosy.vercel.app/#how-to-join) → [join.md](https://realtor-aiclub-rosy.vercel.app/docs/join.md): Admission criteria, regular VOD course track (https://realtor-aiclub-rosy.vercel.app/#join), and freepass track guidelines.
 - [Q&A & AI News Board](https://realtor-aiclub-rosy.vercel.app/news) → [board-qa.md](https://realtor-aiclub-rosy.vercel.app/docs/board-qa.md): Practical AI automation insights, GEO marketing guides, and technical Q&A logs.
-- [Author Profile (코중사)](https://realtor-aiclub-rosy.vercel.app/authors/admin-park/): Author bio, 6-year licensed realtor credentials, YouTube (코중사), blog, Threads, and community links.
+- [Author Profile (코중사)](https://realtor-aiclub-rosy.vercel.app/authors/admin-park): Author bio, 6-year licensed realtor credentials, YouTube (코중사), blog, Threads, and community links.
 - [About](https://realtor-aiclub-rosy.vercel.app/about): Community mission, Co-Build · Share · Synergize philosophy, and overview.
 - [Contact](https://realtor-aiclub-rosy.vercel.app/contact): Official KakaoTalk open chat, Naver Cafe, LiveKlass VOD course, and SNS channels.
 - [Privacy Policy](https://realtor-aiclub-rosy.vercel.app/privacy): Privacy policy disclosing Google Analytics (GA4) and Meta Pixel cookie usage.

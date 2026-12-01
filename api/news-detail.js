@@ -271,16 +271,16 @@ function buildAuthorBioHtml() {
       <div class="p-5 rounded-xl bg-surface-elevated border border-border">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-3">
           <div class="flex items-center gap-3.5">
-            <a href="/authors/admin-park/" class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0 font-heading-md text-sm font-bold text-primary no-underline" style="background: rgba(154, 168, 255, 0.14); border: 1px solid rgba(154, 168, 255, 0.32);">코중사</a>
+            <a href="/authors/admin-park" class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0 font-heading-md text-sm font-bold text-primary no-underline" style="background: rgba(154, 168, 255, 0.14); border: 1px solid rgba(154, 168, 255, 0.32);">코중사</a>
             <div>
               <div class="flex flex-wrap items-center gap-2">
-                <a href="/authors/admin-park/" class="font-heading-md text-base font-bold text-on-surface hover:text-primary no-underline">코중사</a>
+                <a href="/authors/admin-park" class="font-heading-md text-base font-bold text-on-surface hover:text-primary no-underline">코중사</a>
                 <span class="px-2 py-0.5 rounded-full font-label-sm text-[11px] font-bold dusk-badge-accent">현업 6년차 공인중개사</span>
               </div>
               <p class="text-xs text-muted mt-0.5">코중사 유튜브 채널 · 중개사 AI 클럽 커뮤니티 · 중개업 자동화 온라인 강의 운영</p>
             </div>
           </div>
-          <a href="/authors/admin-park/" class="text-xs font-bold text-primary hover:underline shrink-0">운영자 소개 및 전체 글 보기 →</a>
+          <a href="/authors/admin-park" class="text-xs font-bold text-primary hover:underline shrink-0">운영자 소개 및 전체 글 보기 →</a>
         </div>
         <p class="text-sm text-grey-600 leading-relaxed mb-3">
           현업 6년차 공인중개사로서 '코중사' 유튜브 채널과 '중개사 AI 클럽' 커뮤니티, 중개업 자동화 관련 온라인 강의를 운영하며 현업 중개사를 위한 AI·바이브 코딩 실무 가이드를 집필하고 있습니다.
@@ -419,10 +419,10 @@ export default async function handler(req, res) {
     },
     "author": {
       "@type": "Person",
-      "@id": "https://realtor-aiclub-rosy.vercel.app/authors/admin-park/#person",
+      "@id": "https://realtor-aiclub-rosy.vercel.app/authors/admin-park#person",
       "name": "코중사",
       "jobTitle": "현업 6년차 공인중개사 · 중개사 AI 클럽 운영자",
-      "url": "https://realtor-aiclub-rosy.vercel.app/authors/admin-park/",
+      "url": "https://realtor-aiclub-rosy.vercel.app/authors/admin-park",
       "sameAs": [
         "https://www.youtube.com/channel/UCk6gvijn5opo3eFTrAyG9bA",
         "https://cafe.naver.com/airealtor",
@@ -526,7 +526,7 @@ ${ogImageTag}
       <time datetime="${escapeHtml(post.date || '')}" class="text-muted font-label-sm text-xs">작성일: ${escapeHtml(post.date || '')}</time>
       ${modifiedDateLabel ? `<span class="text-grey-700 text-xs">·</span><time datetime="${escapeHtml(modifiedDateLabel)}" class="text-primary font-label-sm text-xs font-medium">최종 수정일: ${escapeHtml(modifiedDateLabel)}</time>` : ''}
       <span class="text-grey-700 text-xs">·</span>
-      <a href="/authors/admin-park/" class="text-xs font-medium text-on-surface hover:text-primary no-underline">작성자: <strong>코중사</strong> (현업 6년차 공인중개사)</a>
+      <a href="/authors/admin-park" class="text-xs font-medium text-on-surface hover:text-primary no-underline">작성자: <strong>코중사</strong> (현업 6년차 공인중개사)</a>
     </div>
     <h1 class="font-display-hero text-2xl md:text-3xl text-on-surface mb-6 leading-snug font-bold">${escapeHtml(post.title || '')}</h1>
     <hr class="border-border mb-8">

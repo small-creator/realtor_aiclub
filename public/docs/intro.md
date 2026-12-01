@@ -13,7 +13,7 @@
 > "중개업무의 상당 부분은 공적장부 확인, 매물 정리, 반복적인 블로그·플랫폼 광고 등록으로 채워져 있습니다. 중개사 AI 클럽 크루원들은 바이브 코딩을 통해 매물 수집부터 문서 정리, 마케팅 초안 작성까지의 반복 파이프라인을 자동화하고, 절감한 시간을 고객 대면 상담과 권리 분석에 집중하고 있습니다."
 
 ## 운영자 및 운영자 소개 (Author & Founder Profile)
-- **활동명**: 코중사 ([운영자 소개 페이지](https://realtor-aiclub-rosy.vercel.app/authors/admin-park/))
+- **활동명**: 코중사 ([운영자 소개 페이지](https://realtor-aiclub-rosy.vercel.app/authors/admin-park))
 - **자격 및 경력**: 대한민국 공인중개사 자격 보유 · 현업 6년차 공인중개사
 - **주요 활동**:
   - '코중사' 유튜브 채널 운영 (https://www.youtube.com/channel/UCk6gvijn5opo3eFTrAyG9bA)

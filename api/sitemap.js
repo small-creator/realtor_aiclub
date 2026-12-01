@@ -52,7 +52,7 @@ export default async function handler(req, res) {
     <lastmod>${latestDate}</lastmod>
   </url>
   <url>
-    <loc>https://realtor-aiclub-rosy.vercel.app/authors/admin-park/</loc>
+    <loc>https://realtor-aiclub-rosy.vercel.app/authors/admin-park</loc>
     <lastmod>${latestDate}</lastmod>
   </url>
   <url>

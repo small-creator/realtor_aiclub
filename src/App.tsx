@@ -1723,7 +1723,7 @@ ${smsInputs.agentName}입니다.
           <div className="footer-meta">
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginBottom: '8px', fontSize: '0.82rem' }}>
               <a href="/about" style={{ color: 'var(--color-text-secondary)', textDecoration: 'none', fontWeight: 500 }}>소개</a>
-              <a href="/authors/admin-park/" style={{ color: 'var(--color-accent)', textDecoration: 'none', fontWeight: 600 }}>운영자 소개 (코중사)</a>
+              <a href="/authors/admin-park" style={{ color: 'var(--color-accent)', textDecoration: 'none', fontWeight: 600 }}>운영자 소개 (코중사)</a>
               <a href="/news" style={{ color: 'var(--color-text-secondary)', textDecoration: 'none' }}>AI 뉴스 &amp; 실무 가이드</a>
               <a href="/contact" style={{ color: 'var(--color-text-secondary)', textDecoration: 'none', fontWeight: 500 }}>문의</a>
               <a href="/privacy" style={{ color: 'var(--color-text-secondary)', textDecoration: 'none', fontWeight: 600 }}>개인정보처리방침</a>
