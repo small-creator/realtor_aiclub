@@ -57,6 +57,115 @@ function trackNewsCourseClick(contentLocation, url) {
   }
 }
 
+const SERIES_GROUPS = [
+  [22, 23, 28, 3],
+  [17, 19, 20],
+  [9, 10, 12, 29],
+  [2, 30, 32],
+  [15, 24, 25],
+  [11, 27, 31, 14],
+  [4, 5],
+  [7, 8, 21],
+  [16, 26, 33]
+];
+
+function buildRelatedPostsHtml(post, allPosts) {
+  if (!post || !Array.isArray(allPosts) || allPosts.length <= 1) return '';
+  const picked = [];
+  const seen = new Set([Number(post.id)]);
+
+  const group = SERIES_GROUPS.find(g => g.includes(Number(post.id)));
+  if (group) {
+    group.forEach(sid => {
+      if (!seen.has(sid)) {
+        const found = allPosts.find(p => Number(p.id) === sid);
+        if (found) {
+          seen.add(sid);
+          picked.push({ item: found, isSeries: true });
+        }
+      }
+    });
+  }
+
+  allPosts.forEach(p => {
+    const pid = Number(p.id);
+    if (!seen.has(pid) && p.category === post.category && picked.length < 4) {
+      seen.add(pid);
+      picked.push({ item: p, isSeries: false });
+    }
+  });
+
+  allPosts.forEach(p => {
+    const pid = Number(p.id);
+    if (!seen.has(pid) && picked.length < 4) {
+      seen.add(pid);
+      picked.push({ item: p, isSeries: false });
+    }
+  });
+
+  if (!picked.length) return '';
+
+  const cardsHtml = picked.slice(0, 4).map(({ item, isSeries }) => {
+    const catColor = getCategoryColor(item.category);
+    const badgeLabel = isSeries ? '시리즈 연결 글' : escapeHtml(item.category || '');
+    const badgeClass = isSeries ? 'dusk-badge-apricot' : catColor;
+    return `
+      <a href="/news/${item.id}" class="news-item p-4 rounded-xl block no-underline">
+        <div class="flex items-center gap-2 mb-2">
+          <span class="px-2 py-0.5 rounded-full font-label-sm text-[11px] font-bold ${badgeClass}">${badgeLabel}</span>
+          <span class="text-muted font-label-sm text-xs">${escapeHtml(item.date || '')}</span>
+        </div>
+        <h3 class="font-heading-md text-sm md:text-base font-bold text-on-surface line-clamp-2 leading-snug">${escapeHtml(item.title || '')}</h3>
+      </a>
+    `;
+  }).join('');
+
+  return `
+    <section class="mt-10 pt-8 border-t border-border" aria-label="관련 게시글">
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="font-heading-lg text-lg font-bold text-on-surface">관련 아티클 &amp; 시리즈 더보기</h2>
+        <a href="/news" class="text-xs font-medium text-primary hover:underline">전체 목록 보기 →</a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+        ${cardsHtml}
+      </div>
+    </section>
+  `;
+}
+
+function buildAuthorBioHtml() {
+  return `
+    <section class="mt-10 pt-8 border-t border-border" aria-label="작성자 소개">
+      <div class="p-5 rounded-xl bg-surface-elevated border border-border">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-3">
+          <div class="flex items-center gap-3.5">
+            <a href="/authors/admin-park/" class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0 font-heading-md text-sm font-bold text-primary no-underline" style="background: rgba(154, 168, 255, 0.14); border: 1px solid rgba(154, 168, 255, 0.32);">코중사</a>
+            <div>
+              <div class="flex flex-wrap items-center gap-2">
+                <a href="/authors/admin-park/" class="font-heading-md text-base font-bold text-on-surface hover:text-primary no-underline">코중사</a>
+                <span class="px-2 py-0.5 rounded-full font-label-sm text-[11px] font-bold dusk-badge-accent">현업 6년차 공인중개사</span>
+              </div>
+              <p class="text-xs text-muted mt-0.5">코중사 유튜브 채널 · 중개사 AI 클럽 커뮤니티 · 중개업 자동화 온라인 강의 운영</p>
+            </div>
+          </div>
+          <a href="/authors/admin-park/" class="text-xs font-bold text-primary hover:underline shrink-0">운영자 소개 및 전체 글 보기 →</a>
+        </div>
+        <p class="text-sm text-grey-600 leading-relaxed mb-3">
+          현업 6년차 공인중개사로서 '코중사' 유튜브 채널과 '중개사 AI 클럽' 커뮤니티, 중개업 자동화 관련 온라인 강의를 운영하며 현업 중개사를 위한 AI·바이브 코딩 실무 가이드를 집필하고 있습니다.
+        </p>
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <a href="https://www.youtube.com/channel/UCk6gvijn5opo3eFTrAyG9bA" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-surface border border-border text-on-surface hover:text-primary no-underline">유튜브 채널</a>
+          <a href="https://blog.naver.com/masuguri" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-surface border border-border text-on-surface hover:text-primary no-underline">네이버 블로그</a>
+          <a href="https://www.threads.com/@coding_x_realtor" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-surface border border-border text-on-surface hover:text-primary no-underline">스레드</a>
+          <a href="https://cafe.naver.com/airealtor" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-surface border border-border text-on-surface hover:text-primary no-underline">중개사 AI 클럽 카페</a>
+          <a href="https://open.kakao.com/o/gNO9I4Jh" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-surface border border-border text-on-surface hover:text-primary no-underline">중개업 자동화 단톡방</a>
+          <a href="https://cojungsa.liveklass.com/classes/317917?utm_source=club&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-surface border border-border text-on-surface hover:text-primary no-underline">중개업 자동화 강의</a>
+        </div>
+      </div>
+    </section>
+  `;
+}
+
 function buildCourseCtaHtml(postId) {
   const loc = 'news_post_' + postId;
   const url = 'https://cojungsa.liveklass.com/classes/317917?utm_source=club&utm_medium=referral&utm_content=' + loc;
@@ -99,7 +208,7 @@ function isAdmin() {
 }
 
 function requireAdmin() {
-  if (!isAdmin()) window.location.href = 'admin.html';
+  if (!isAdmin()) window.location.href = '/admin';
 }
 
 async function _getFileData() {
@@ -121,15 +230,19 @@ const DEFAULT_POSTS = [
     "id": 2,
     "category": "GEO마케팅",
     "videoId": "i23LAIhm2Fs",
-    "title": "챗GPT·제미나이가 우리 부동산을 추천할까? AI 시대, 공인중개사 필수 GEO 전략",
+    "title": "공인중개사 GEO 마케팅: 챗GPT 부동산 추천 선점법",
     "date": "2026-08-08",
-    "content": "# 🤖 \"챗GPT·제미나이가 우리 부동산을 추천할까?\" AI 시대, 공인중개사 필수 GEO 전략\n\n구글 비즈니스 프로필 등록과 리뷰 관리로 AI 추천 후보군을 선점하는 실전 전략입니다."
+    "author": "코중사",
+    "description": "검색 이용자의 절반 이상이 챗GPT·제미나이 등 AI 검색을 활용하는 시대에, 구글 비즈니스 프로필 등록과 리뷰 관리로 우리 부동산을 AI 추천 후보에 올리는 GEO 전략을 안내합니다.",
+    "content": "구글 비즈니스 프로필 등록과 리뷰 관리로 AI 추천 후보군을 선점하는 실전 전략입니다."
   },
   {
     "id": 1,
     "category": "AI뉴스",
-    "title": "중개사 AI 클럽 첫 게시판 개설!",
+    "title": "중개사 AI 클럽 게시판 오픈: 중개업 자동화 가이드",
     "date": "2026-07-08",
+    "author": "코중사",
+    "description": "중개사 AI 클럽 공식 게시판에서 현업 공인중개사의 실무 시간을 아껴주는 최신 AI 뉴스, 바이브 코딩 자동화 프로그램 개발 팁, GEO 마케팅 가이드를 확인하실 수 있습니다.",
     "content": "## 중개사 AI 클럽 게시판 오픈\n\n중개업 자동화를 위한 최신 **AI 뉴스**와 **개발 팁**을 이곳에서 확인하실 수 있습니다."
   }
 ];
@@ -195,7 +308,8 @@ async function deletePost(id) {
 
 function renderMarkdown(src) {
   if (!src) return '';
-  const lines = src.split('\n');
+  const cleanedSrc = String(src).replace(/^\s*#\s+[^\n]+\n+/, '');
+  const lines = cleanedSrc.split('\n');
   let html = '';
   let inCode = false, codeLines = [];
   let listType = '', listItems = [];
@@ -232,12 +346,13 @@ function renderMarkdown(src) {
     return text.split('`').map((p, i) => {
       if (i % 2 === 1) return `<code class="bg-gray-800 px-1 rounded text-sm font-mono text-cyan-400">${escapeHtml(p)}</code>`;
       let s = escapeHtml(p);
-      s = s.replace(/\[!\[([^\]]*)\]\((https?:\/\/[^)]+)\)\]\((https?:\/\/[^)]+)\)/g, '<a href="$3" target="_blank" rel="noopener noreferrer" class="block my-3"><img src="$2" alt="$1" class="rounded-lg max-w-full h-auto"></a>');
-      s = s.replace(/!\[([^\]]*)\]\((https?:\/\/[^)]+)\)/g, '<img src="$2" alt="$1" class="my-3 rounded-lg max-w-full h-auto">');
+      s = s.replace(/\[!\[([^\]]*)\]\((https?:\/\/[^)]+)\)\]\((https?:\/\/[^)]+)\)/g, '<a href="$3" target="_blank" rel="noopener noreferrer" class="block my-3"><img src="$2" alt="$1" loading="lazy" class="rounded-lg max-w-full h-auto"></a>');
+      s = s.replace(/!\[([^\]]*)\]\((https?:\/\/[^)]+|\/[^)]+)\)/g, '<img src="$2" alt="$1" loading="lazy" class="my-4 rounded-xl border border-border max-w-full h-auto">');
       s = s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
       s = s.replace(/\*(.+?)\*/g, '<em>$1</em>');
       s = s.replace(/~~(.+?)~~/g, '<del>$1</del>');
-      s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^)]+|mailto:[^)]+)\)/g, '<a href="$2" class="text-cyan-400 underline" target="_blank" rel="noopener noreferrer">$1</a>');
+      s = s.replace(/\[([^\]]+)\]\((\/[^)]+)\)/g, '<a href="$2" class="text-primary underline font-medium">$1</a>');
+      s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^)]+|mailto:[^)]+)\)/g, '<a href="$2" class="text-primary underline" target="_blank" rel="noopener noreferrer">$1</a>');
       return s;
     }).join('');
   }
@@ -273,8 +388,9 @@ function renderMarkdown(src) {
     const hm = line.match(/^(#{1,6})\s+(.*)/);
     if (hm) {
       html += flushList() + flushTable();
-      const sz = ['text-2xl', 'text-xl', 'text-lg', 'text-base', 'text-sm', 'text-xs'][hm[1].length - 1];
-      html += `<h${hm[1].length} class="${sz} font-bold my-3 text-cyan-400">${inline(hm[2])}</h${hm[1].length}>`;
+      const level = Math.max(2, hm[1].length);
+      const sz = ['text-2xl', 'text-xl', 'text-lg', 'text-base', 'text-sm', 'text-xs'][level - 1];
+      html += `<h${level} class="${sz} font-bold my-3 text-cyan-400">${inline(hm[2])}</h${level}>`;
       continue;
     }
     if (/^-{3,}$/.test(line.trim())) { html += flushList() + flushTable() + '<hr class="my-4 border-gray-800">'; continue; }
@@ -292,6 +408,27 @@ function renderMarkdown(src) {
   html += flushList() + flushTable();
   if (inCode) html += `<pre class="bg-gray-900 border border-gray-800 rounded-lg p-4 overflow-x-auto my-3"><code class="text-sm font-mono text-gray-300">${escapeHtml(codeLines.join('\n'))}</code></pre>`;
   return html;
+}
+
+function buildMetaDescription(post) {
+  if (!post) return '';
+  if (post.description && String(post.description).trim()) {
+    return String(post.description).trim();
+  }
+  const lines = String(post.content || '').split('\n');
+  for (const rawLine of lines) {
+    const s = rawLine.trim();
+    if (!s || s.includes('핵심 요약') || s.includes('TL;DR') || s.startsWith('#') || s.startsWith('@[youtube]')) {
+      continue;
+    }
+    const cleaned = markdownToText(s.replace(/^>?\s*[-*]\s*/, ''));
+    if (cleaned.length >= 40) {
+      if (cleaned.length <= 120) return cleaned;
+      const cut = cleaned.slice(0, 118).replace(/[,·\s]+[^\s,·]*$/, '');
+      return cut.endsWith('다.') ? cut : `${cut}.`;
+    }
+  }
+  return markdownToText(String(post.content || '').replace(/\[핵심 요약\s*\(TL;DR\)\]/gi, '')).slice(0, 118);
 }
 
 function markdownToText(src) {

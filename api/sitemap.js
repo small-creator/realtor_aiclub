@@ -21,22 +21,23 @@ export default async function handler(req, res) {
 
   if (!posts.length) {
     posts = [
-      { id: 2, date: "2026-08-08" },
-      { id: 1, date: "2026-07-08" }
+      { id: 2, date: "2026-08-08", dateModified: "2026-12-01" },
+      { id: 1, date: "2026-07-08", dateModified: "2026-12-01" }
     ];
   }
 
-  const latestDate = posts.reduce((max, p) => (p.date && p.date > max ? p.date : max), '2026-11-23');
+  const latestDate = posts.reduce((max, p) => {
+    const d = p.dateModified || p.date || '';
+    return d > max ? d : max;
+  }, '2026-12-01');
 
   let postUrls = '';
   posts.forEach(p => {
-    const d = p.date || latestDate;
+    const d = p.dateModified || p.date || latestDate;
     postUrls += `
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/${p.id}</loc>
     <lastmod>${d}</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
   </url>`;
   });
 
@@ -45,51 +46,27 @@ export default async function handler(req, res) {
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/</loc>
     <lastmod>${latestDate}</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news</loc>
     <lastmod>${latestDate}</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>${postUrls}
+  </url>
   <url>
-    <loc>https://realtor-aiclub-rosy.vercel.app/llms.txt</loc>
+    <loc>https://realtor-aiclub-rosy.vercel.app/authors/admin-park/</loc>
     <lastmod>${latestDate}</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://realtor-aiclub-rosy.vercel.app/docs/intro.md</loc>
-    <lastmod>2026-07-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://realtor-aiclub-rosy.vercel.app/about</loc>
+    <lastmod>${latestDate}</lastmod>
   </url>
   <url>
-    <loc>https://realtor-aiclub-rosy.vercel.app/docs/curriculum.md</loc>
-    <lastmod>2026-07-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://realtor-aiclub-rosy.vercel.app/contact</loc>
+    <lastmod>${latestDate}</lastmod>
   </url>
   <url>
-    <loc>https://realtor-aiclub-rosy.vercel.app/docs/vault.md</loc>
-    <lastmod>2026-07-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://realtor-aiclub-rosy.vercel.app/docs/join.md</loc>
-    <lastmod>2026-07-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://realtor-aiclub-rosy.vercel.app/docs/board-qa.md</loc>
-    <lastmod>2026-07-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
+    <loc>https://realtor-aiclub-rosy.vercel.app/privacy</loc>
+    <lastmod>${latestDate}</lastmod>
+  </url>${postUrls}
 </urlset>`;
 
   res.status(200).send(xml);

@@ -4,11 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0f111a" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <title>중개사 AI 클럽 - 공인중개사를 위한 AI 프로그램 개발 커뮤니티</title>
     <meta name="description" content="공인중개사가 바이브 코딩으로 네이버 부동산 크롤링 및 중개업 자동화 프로그램을 직접 개발·공유하는 공인중개사 AI 자동화 커뮤니티입니다." />
-    <meta name="keywords" content="중개사 AI 클럽, 공인중개사 AI, 바이브 코딩, 부동산 크롤링, 부동산 자동화, 매물 자동 업로드, 공인중개사 커뮤니티, 부동산 AI 프로그램, 중개업자동화, 부동산프로그램, 네이버부동산크롤링, 중개실무" />
     <link rel="canonical" href="https://realtor-aiclub-rosy.vercel.app/" />
 
     <meta property="og:type" content="website" />
@@ -16,10 +18,15 @@
     <meta property="og:title" content="중개사 AI 클럽 - 공인중개사를 위한 AI 프로그램 개발 커뮤니티" />
     <meta property="og:description" content="공인중개사가 바이브 코딩으로 네이버 부동산 크롤링 및 중개업 자동화 프로그램을 직접 개발·공유하는 공인중개사 AI 자동화 커뮤니티입니다." />
     <meta property="og:site_name" content="중개사 AI 클럽" />
+    <meta property="og:image" content="https://realtor-aiclub-rosy.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="중개사 AI 클럽 - AI를 활용하는 상위 1% 중개사들의 중개업 자동화 비밀기지" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="중개사 AI 클럽 - 공인중개사를 위한 AI 프로그램 개발 커뮤니티" />
     <meta name="twitter:description" content="공인중개사가 바이브 코딩으로 네이버 부동산 크롤링 및 중개업 자동화 프로그램을 직접 개발·공유하는 공인중개사 AI 자동화 커뮤니티입니다." />
+    <meta name="twitter:image" content="https://realtor-aiclub-rosy.vercel.app/og-image.png" />
 
     <script type="application/ld+json">
     {
@@ -40,16 +47,58 @@
           "@id": "https://realtor-aiclub-rosy.vercel.app/#organization",
           "name": "중개사 AI 클럽",
           "url": "https://realtor-aiclub-rosy.vercel.app",
-          "description": "공인중개사가 바이브 코딩(Vibe Coding) 기법으로 실무 자동화 프로그램을 직접 개발하고 무제한 공유하는 공인중개사 전문 AI 커뮤니티 플랫폼"
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://realtor-aiclub-rosy.vercel.app/logo.png",
+            "width": 512,
+            "height": 512
+          },
+          "description": "공인중개사가 바이브 코딩(Vibe Coding) 기법으로 실무 자동화 프로그램을 직접 개발하고 무제한 공유하는 공인중개사 전문 AI 커뮤니티 플랫폼",
+          "founder": {
+            "@id": "https://realtor-aiclub-rosy.vercel.app/authors/admin-park/#person"
+          },
+          "sameAs": [
+            "https://www.youtube.com/channel/UCk6gvijn5opo3eFTrAyG9bA",
+            "https://cafe.naver.com/airealtor",
+            "https://cojungsa.liveklass.com/classes/317917",
+            "https://blog.naver.com/masuguri",
+            "https://www.threads.com/@coding_x_realtor",
+            "https://open.kakao.com/o/gNO9I4Jh"
+          ]
         },
         {
           "@type": "Course",
           "@id": "https://realtor-aiclub-rosy.vercel.app/#course",
           "name": "중개사 AI 클럽 3강 바이브 코딩 실무 교육 과정",
           "description": "자연어 지시어로 프로그램을 100% 직접 개발 및 자동화하는 3강 바이브 코딩 실무 교육 과정",
+          "url": "https://cojungsa.liveklass.com/classes/317917",
+          "inLanguage": "ko",
           "provider": {
             "@id": "https://realtor-aiclub-rosy.vercel.app/#organization"
-          }
+          },
+          "instructor": {
+            "@id": "https://realtor-aiclub-rosy.vercel.app/authors/admin-park/#person"
+          },
+          "offers": [
+            {
+              "@type": "Offer",
+              "category": "Paid",
+              "priceCurrency": "KRW",
+              "availability": "https://schema.org/InStock",
+              "url": "https://cojungsa.liveklass.com/classes/317917"
+            }
+          ],
+          "hasCourseInstance": [
+            {
+              "@type": "CourseInstance",
+              "courseMode": "online",
+              "courseWorkload": "PT6H",
+              "inLanguage": "ko",
+              "instructor": {
+                "@id": "https://realtor-aiclub-rosy.vercel.app/authors/admin-park/#person"
+              }
+            }
+          ]
         },
         {
           "@type": "FAQPage",
@@ -76,11 +125,45 @@
         {
           "@type": "Person",
           "@id": "https://realtor-aiclub-rosy.vercel.app/authors/admin-park/#person",
-          "name": "박대표",
-          "jobTitle": "Head of Realtor AI Club Dev Team",
+          "name": "코중사",
+          "url": "https://realtor-aiclub-rosy.vercel.app/authors/admin-park/",
+          "jobTitle": "현업 6년차 공인중개사 · 중개사 AI 클럽 운영자",
+          "description": "현업 6년차 공인중개사. 코중사 유튜브 채널을 운영하고 중개사 AI 클럽 커뮤니티와 중개업 자동화 관련 온라인 강의를 운영하고 있습니다.",
+          "hasCredential": {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "license",
+            "name": "공인중개사 자격"
+          },
+          "knowsAbout": [
+            "부동산 중개 실무",
+            "중개업 자동화",
+            "바이브 코딩 (Vibe Coding)",
+            "공인중개사 AI 활용",
+            "부동산 마케팅 자동화"
+          ],
+          "sameAs": [
+            "https://www.youtube.com/channel/UCk6gvijn5opo3eFTrAyG9bA",
+            "https://blog.naver.com/masuguri",
+            "https://www.threads.com/@coding_x_realtor",
+            "https://cafe.naver.com/airealtor",
+            "https://open.kakao.com/o/gNO9I4Jh",
+            "https://cojungsa.liveklass.com/classes/317917?utm_source=club&utm_medium=referral"
+          ],
           "worksFor": {
             "@id": "https://realtor-aiclub-rosy.vercel.app/#organization"
           }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://realtor-aiclub-rosy.vercel.app/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "홈",
+              "item": "https://realtor-aiclub-rosy.vercel.app/"
+            }
+          ]
         }
       ]
     }
@@ -96,16 +179,26 @@
       gtag('config', 'G-KSG94WDMWQ');
     </script>
     <script>
-      !function(f,b,e,v,n,t,s)
-      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
-      fbq('init', '1693008282444003');
-      fbq('track', 'PageView');
+      !function(f,b,e,v,n){
+        if(f.fbq)return;
+        n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
+        var loaded=false;
+        function loadFb(){
+          if(loaded)return;loaded=true;
+          var t=b.createElement(e);t.async=!0;t.src=v;
+          var s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s);
+        }
+        fbq('init','1693008282444003');
+        fbq('track','PageView');
+        ['pointerdown','keydown','scroll','touchstart'].forEach(function(ev){
+          f.addEventListener(ev,loadFb,{once:true,passive:true});
+        });
+        f.addEventListener('load',function(){
+          if('requestIdleCallback' in f){f.requestIdleCallback(loadFb,{timeout:3500});}
+          else{setTimeout(loadFb,3500);}
+        },{once:true});
+      }(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
     </script>
   </head>
   <body>

@@ -1,10 +1,15 @@
-# Realtor AI Club AI Core Guide
+# Realtor AI Club (중개사 AI 클럽) AI Core Guide
 
-This is the official machine-readable index for Realtor AI Club B2B services, system architecture, curriculum, and automation programs.
+> Official machine-readable index for Realtor AI Club (https://realtor-aiclub-rosy.vercel.app): A practical AI & Vibe Coding automation community for licensed real estate agents in Korea.
 
 ## Core Documentation
-- [Introduction](https://realtor-aiclub.vercel.app/) → [intro.md](https://realtor-aiclub.vercel.app/docs/intro.md): Core platform overview, objectives, and value propositions of Realtor AI Club.
-- [Curriculum](https://realtor-aiclub.vercel.app/news) → [curriculum.md](https://realtor-aiclub.vercel.app/docs/curriculum.md): The official 3-step Vibe Coding education curriculum details.
-- [Program Vault](https://realtor-aiclub.vercel.app/news) → [vault.md](https://realtor-aiclub.vercel.app/docs/vault.md): Comprehensive inventory of functional real estate automation programs.
-- [Joining Guide](https://realtor-aiclub.vercel.app/news) → [join.md](https://realtor-aiclub.vercel.app/docs/join.md): Admission criteria, cohort 2 application, and freepass track guidelines.
-- [Q&A Board](https://realtor-aiclub.vercel.app/news) → [board-qa.md](https://realtor-aiclub.vercel.app/docs/board-qa.md): Discussion board Q&A logs for real-world real estate automation cases.
+- [Introduction](https://realtor-aiclub-rosy.vercel.app/) → [intro.md](https://realtor-aiclub-rosy.vercel.app/docs/intro.md): Core platform overview, objectives, and value propositions of Realtor AI Club.
+- [Curriculum](https://realtor-aiclub-rosy.vercel.app/#vibe-playground) → [curriculum.md](https://realtor-aiclub-rosy.vercel.app/docs/curriculum.md): The official 3-step Vibe Coding education curriculum and simulator details.
+- [Program Vault](https://realtor-aiclub-rosy.vercel.app/#vault) → [vault.md](https://realtor-aiclub-rosy.vercel.app/docs/vault.md): Comprehensive inventory of functional real estate automation programs in the Secret Vault.
+- [Joining Guide](https://realtor-aiclub-rosy.vercel.app/#how-to-join) → [join.md](https://realtor-aiclub-rosy.vercel.app/docs/join.md): Admission criteria, regular VOD course track (https://realtor-aiclub-rosy.vercel.app/#join), and freepass track guidelines.
+- [Q&A & AI News Board](https://realtor-aiclub-rosy.vercel.app/news) → [board-qa.md](https://realtor-aiclub-rosy.vercel.app/docs/board-qa.md): Practical AI automation insights, GEO marketing guides, and technical Q&A logs.
+- [Author Profile (코중사)](https://realtor-aiclub-rosy.vercel.app/authors/admin-park/): Author bio, 6-year licensed realtor credentials, YouTube (코중사), blog, Threads, and community links.
+- [About](https://realtor-aiclub-rosy.vercel.app/about): Community mission, Co-Build · Share · Synergize philosophy, and overview.
+- [Contact](https://realtor-aiclub-rosy.vercel.app/contact): Official KakaoTalk open chat, Naver Cafe, LiveKlass VOD course, and SNS channels.
+- [Privacy Policy](https://realtor-aiclub-rosy.vercel.app/privacy): Privacy policy disclosing Google Analytics (GA4) and Meta Pixel cookie usage.
+- [Complete Single-File Documentation](https://realtor-aiclub-rosy.vercel.app/llms-full.txt): Consolidated full-text documentation for high-context LLMs and search agents.

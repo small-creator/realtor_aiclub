@@ -217,18 +217,44 @@ html, body {
   text-shadow: 0 12px 36px color-mix(in oklab, var(--color-paper) 75%, transparent);
 }
 
-.impressive-heading-line {
-  display: block;
-  opacity: 0;
-  transform: translateY(22px);
-  filter: blur(8px);
-  transition: opacity 850ms var(--ease-out), transform 850ms var(--ease-out), filter 850ms var(--ease-out);
+@keyframes heroBlurRise {
+  from {
+    opacity: 1;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-.impressive-heading-line.is-in {
+@keyframes heroFadeRise {
+  from {
+    opacity: 1;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.impressive-heading-line {
+  display: block;
   opacity: 1;
-  transform: translateY(0);
-  filter: blur(0);
+  animation: heroBlurRise 280ms var(--ease-out) both;
+}
+
+.impressive-heading-line:nth-child(1) {
+  animation-delay: 0ms;
+}
+
+.impressive-heading-line:nth-child(2) {
+  animation-delay: 0ms;
+}
+
+.impressive-heading-line:nth-child(3) {
+  animation-delay: 0ms;
 }
 
 .impressive-heading-line--accent {
@@ -243,17 +269,11 @@ html, body {
   max-width: none;
   line-height: 1.6;
   margin: 0 0 32px;
-  opacity: 0;
-  transform: translateY(16px);
-  transition: opacity 850ms var(--ease-out) 460ms, transform 850ms var(--ease-out) 460ms;
+  opacity: 1;
+  animation: heroFadeRise 300ms var(--ease-out) 0ms both;
   word-break: keep-all;
   text-wrap: balance;
   text-shadow: 0 4px 20px color-mix(in oklab, var(--color-paper) 80%, transparent);
-}
-
-.impressive-subheading.is-in {
-  opacity: 1;
-  transform: translateY(0);
 }
 
 .impressive-actions {
@@ -262,14 +282,8 @@ html, body {
   align-items: center;
   justify-content: center;
   gap: 14px;
-  opacity: 0;
-  transform: translateY(16px);
-  transition: opacity 850ms var(--ease-out) 580ms, transform 850ms var(--ease-out) 580ms;
-}
-
-.impressive-actions.is-in {
   opacity: 1;
-  transform: translateY(0);
+  animation: heroFadeRise 320ms var(--ease-out) 60ms both;
 }
 
 .impressive-btn-glass {
@@ -297,14 +311,8 @@ html, body {
   display: flex;
   justify-content: center;
   width: 100%;
-  opacity: 0;
-  transform: translateY(14px);
-  transition: opacity 850ms var(--ease-out) 740ms, transform 850ms var(--ease-out) 740ms;
-}
-
-.impressive-bottom-tag-wrap.is-in {
   opacity: 1;
-  transform: translateY(0);
+  animation: heroFadeRise 850ms var(--ease-out) 740ms both;
 }
 
 .impressive-bottom-tag {
@@ -1018,6 +1026,10 @@ html, body {
   transform: translateY(-2px);
   border-top-color: var(--color-accent);
   background-color: var(--color-paper-3);
+}
+
+.guide-link-card {
+  text-decoration: none;
 }
 
 .vault-tag {

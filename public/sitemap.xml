@@ -2,248 +2,158 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://realtor-aiclub-rosy.vercel.app/authors/admin-park/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://realtor-aiclub-rosy.vercel.app/about</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://realtor-aiclub-rosy.vercel.app/contact</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://realtor-aiclub-rosy.vercel.app/privacy</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/8</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/7</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/6</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/5</loc>
-    <lastmod>2026-09-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/4</loc>
-    <lastmod>2026-09-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/3</loc>
-    <lastmod>2026-08-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/2</loc>
-    <lastmod>2026-08-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/33</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/32</loc>
-    <lastmod>2026-07-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/31</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/1</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/30</loc>
-    <lastmod>2026-07-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/29</loc>
-    <lastmod>2026-04-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/28</loc>
-    <lastmod>2026-04-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/27</loc>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/26</loc>
-    <lastmod>2026-04-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/25</loc>
-    <lastmod>2026-03-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/24</loc>
-    <lastmod>2026-03-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/23</loc>
-    <lastmod>2026-03-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/22</loc>
-    <lastmod>2026-02-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/21</loc>
-    <lastmod>2026-02-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/20</loc>
-    <lastmod>2025-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/19</loc>
-    <lastmod>2025-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/18</loc>
-    <lastmod>2025-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/17</loc>
-    <lastmod>2025-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/16</loc>
-    <lastmod>2025-12-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/15</loc>
-    <lastmod>2025-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/14</loc>
-    <lastmod>2025-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/13</loc>
-    <lastmod>2025-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/12</loc>
-    <lastmod>2025-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/11</loc>
-    <lastmod>2025-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/10</loc>
-    <lastmod>2025-11-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://realtor-aiclub-rosy.vercel.app/news/9</loc>
-    <lastmod>2025-11-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://realtor-aiclub-rosy.vercel.app/llms.txt</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://realtor-aiclub-rosy.vercel.app/docs/intro.md</loc>
-    <lastmod>2026-07-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://realtor-aiclub-rosy.vercel.app/docs/curriculum.md</loc>
-    <lastmod>2026-07-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://realtor-aiclub-rosy.vercel.app/docs/vault.md</loc>
-    <lastmod>2026-07-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://realtor-aiclub-rosy.vercel.app/docs/join.md</loc>
-    <lastmod>2026-07-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://realtor-aiclub-rosy.vercel.app/docs/board-qa.md</loc>
-    <lastmod>2026-07-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
 </urlset>

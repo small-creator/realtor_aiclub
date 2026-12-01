@@ -1558,6 +1558,113 @@ ${smsInputs.agentName}입니다.
           </div>
         </section>
 
+        <section id="latest-guides" className="section-band">
+          <div className="container flex-col gap-8">
+            <div className="vault-head-row">
+              <div>
+                <h2 className="section-title">최신 AI 실무 가이드 &amp; 인사이트</h2>
+                <p className="section-desc" style={{ marginTop: '12px' }}>
+                  현업 공인중개사를 위한 바이브 코딩 자동화 구축 가이드와 생성형 검색(GEO) 마케팅 실전 아티클입니다.
+                </p>
+              </div>
+              <a href="/news" className="secondary-button">
+                <span>전체 33개 가이드 보기</span>
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              </a>
+            </div>
+
+            <div className="vault-grid">
+              {[
+                {
+                  id: 8,
+                  category: 'AI인사이트',
+                  date: '2026-11-23',
+                  title: '공인중개사 AI 매출 3원칙: 반복 업무 30분 자동화',
+                  desc: '자동화 프로그램을 여러 개 만들어도 현업에서 쓰지 않거나 고객이 체감하지 못하면 매출은 오르지 않으므로, 매일 30분 이상 반복되는 단순 업무부터 자동화해야 합니다.'
+                },
+                {
+                  id: 7,
+                  category: 'AI인사이트',
+                  date: '2026-11-20',
+                  title: '공인중개사 AI 활용 4단계 계급도와 상위 1% 자동화',
+                  desc: '오픈AI 공동 창업자 안드레 카파시는 전 세계 AI 사용자를 활용 깊이에 따라 4단계 깔때기 구조로 분류했으며, 공인중개사가 상위 1%로 도약하는 실무 자동화 전략을 안내합니다.'
+                },
+                {
+                  id: 6,
+                  category: '실무자동화',
+                  date: '2026-11-18',
+                  title: 'AI 브라우저 0원 구축: 건축물대장·매물광고 자동화',
+                  desc: 'AI 브라우저는 채팅 한 줄로 세움터 건축물대장 발급부터 CP사 매물광고 업데이트까지 직접 로그인하고 클릭해 처리해 주는 공인중개사 전용 AI 웹 비서입니다.'
+                },
+                {
+                  id: 5,
+                  category: '실무자동화',
+                  date: '2026-09-16',
+                  title: '무료 매물장·고객관리 앱 5분 제작 (구독료 0원)',
+                  desc: '구글 계정 하나만으로 매월 구독료 0원, 외근 중 스마트폰에서도 바로 확인·등록할 수 있는 나만의 매물장·고객관리 웹앱을 5분 만에 만들 수 있습니다.'
+                },
+                {
+                  id: 4,
+                  category: '실무자동화',
+                  date: '2026-09-04',
+                  title: '통화녹음 고객 DB 자동 정리: Gemini 무료 코드',
+                  desc: '손님과 통화 후 녹음 파일을 구글 드라이브 폴더에 올리기만 하면, Gemini AI가 전사·요약·의뢰 조건 분류를 마쳐 구글 시트 고객 DB에 자동 누적합니다.'
+                },
+                {
+                  id: 3,
+                  category: '실무자동화',
+                  date: '2026-08-22',
+                  title: '공시가격·보증보험 1초 조회 및 보유세 계산기 제작',
+                  desc: 'V-World + 카카오 OpenAPI를 AI 코딩 에이전트에 연동하면 채팅창에 주소만 입력해 연도별 공시가격 조회와 보증보험 가입 판정을 1초 만에 끝낼 수 있습니다.'
+                },
+                {
+                  id: 2,
+                  category: 'GEO마케팅',
+                  date: '2026-08-08',
+                  title: '공인중개사 GEO 마케팅: 챗GPT 부동산 추천 선점법',
+                  desc: '검색 이용자의 절반 이상이 챗GPT·제미나이 등 AI 검색을 활용하는 시대에, 구글 비즈니스 프로필 등록과 리뷰 관리로 우리 부동산을 AI 추천 후보에 올리는 GEO 전략을 안내합니다.'
+                },
+                {
+                  id: 23,
+                  category: '실무자동화',
+                  date: '2026-03-06',
+                  title: '건축물대장 1초 조회: 로그인 없는 클로드 MCP 연동',
+                  desc: '공공데이터포털 건축물대장 오픈 API와 건축물대장 MCP를 연동하면 정부24 로그인 없이 채팅 한 줄만으로 일반·집합 건축물대장 데이터를 1초 만에 즉시 조회할 수 있습니다.'
+                },
+                {
+                  id: 17,
+                  category: '실무자동화',
+                  date: '2025-12-16',
+                  title: '공인중개사 고객 일정 카카오 알림톡 자동발송 구축법',
+                  desc: '구글 시트에 고객 전화번호와 방문 일시만 입력하면 Make와 솔라피를 통해 예약 확정 카카오 알림톡과 방문 전날 리마인드 알림톡이 자동으로 발송되는 고객관리 시스템을 구축합니다.'
+                }
+              ].map((guide) => (
+                <a
+                  key={guide.id}
+                  href={`/news/${guide.id}`}
+                  className="vault-card guide-link-card spotlight"
+                >
+                  <div className="flex-row justify-between items-center">
+                    <span className="vault-tag">{guide.category}</span>
+                    <span className="vault-dev">{guide.date}</span>
+                  </div>
+                  <h3 className="vault-title">
+                    <span>{guide.title}</span>
+                    <ArrowUpRight className="w-3.5 h-3.5 dusk-muted flex-shrink-0" aria-hidden="true" />
+                  </h3>
+                  <p className="vault-desc">
+                    {guide.desc}
+                  </p>
+                  <div className="vault-card-footer">
+                    <span className="vault-impact">작성자: 코중사 · 실무 가이드 읽기</span>
+                    <span className="vault-more">/news/{guide.id}</span>
+                  </div>
+                </a>
+              ))}
+            </div>
+          </div>
+        </section>
+
         <section id="join" className="join-section">
           <div className="container join-container">
             <div className="join-vision-header">
@@ -1614,6 +1721,18 @@ ${smsInputs.agentName}입니다.
             <span className="footer-logo-text">중개사 AI 클럽</span>
           </div>
           <div className="footer-meta">
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginBottom: '8px', fontSize: '0.82rem' }}>
+              <a href="/about" style={{ color: 'var(--color-text-secondary)', textDecoration: 'none', fontWeight: 500 }}>소개</a>
+              <a href="/authors/admin-park/" style={{ color: 'var(--color-accent)', textDecoration: 'none', fontWeight: 600 }}>운영자 소개 (코중사)</a>
+              <a href="/news" style={{ color: 'var(--color-text-secondary)', textDecoration: 'none' }}>AI 뉴스 &amp; 실무 가이드</a>
+              <a href="/contact" style={{ color: 'var(--color-text-secondary)', textDecoration: 'none', fontWeight: 500 }}>문의</a>
+              <a href="/privacy" style={{ color: 'var(--color-text-secondary)', textDecoration: 'none', fontWeight: 600 }}>개인정보처리방침</a>
+              <a href="https://www.youtube.com/channel/UCk6gvijn5opo3eFTrAyG9bA" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-text-secondary)', textDecoration: 'none' }}>코중사 유튜브</a>
+              <a href="https://blog.naver.com/masuguri" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-text-secondary)', textDecoration: 'none' }}>네이버 블로그</a>
+              <a href="https://www.threads.com/@coding_x_realtor" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-text-secondary)', textDecoration: 'none' }}>스레드</a>
+              <a href="https://cafe.naver.com/airealtor" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-text-secondary)', textDecoration: 'none' }}>중개사 AI 클럽 카페</a>
+              <a href="https://open.kakao.com/o/gNO9I4Jh" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-text-secondary)', textDecoration: 'none' }}>자동화 단톡방</a>
+            </div>
             <div>
               &copy; 2026 중개사 AI 클럽 (Co-Build, Share, Synergize). 모든 문서 자료는 정예 크루 독점적 자산입니다.
             </div>

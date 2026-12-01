@@ -4,51 +4,15 @@
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
 <meta name="theme-color" content="#0f111a">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <title>게시글 상세 | 중개사 AI 클럽</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/board-tailwind.css">
 <link rel="stylesheet" href="/dusk-board.css">
-<script id="tailwind-config">
-tailwind.config = {
-  darkMode: "class",
-  theme: {
-    extend: {
-      "colors": {
-        "secondary": "#8b5cf6",
-        "border": "rgba(255, 255, 255, 0.08)",
-        "muted": "#94a3b8",
-        "grey-700": "#64748b",
-        "on-surface": "#f8fafc",
-        "success": "#10b981",
-        "on-background": "#f8fafc",
-        "secondary-container": "rgba(139, 92, 246, 0.15)",
-        "on-secondary-container": "#c084fc",
-        "surface-container-low": "#0f0f15",
-        "on-secondary": "#ffffff",
-        "surface-container-lowest": "#07070a",
-        "primary": "#9aa8ff",
-        "primary-container": "rgba(154, 168, 255, 0.15)",
-        "on-primary": "#14182b",
-        "error": "#ef4444",
-        "outline-variant": "rgba(255, 255, 255, 0.1)",
-        "surface-container-highest": "#1e1e2f",
-        "surface-dim": "#0c0c12",
-        "inverse-on-surface": "#07070a",
-        "surface-container": "#141420",
-        "canvas": "#07070a",
-        "grey-600": "#94a3b8",
-        "on-surface-variant": "#cbd5e1"
-      },
-      "borderRadius": { "DEFAULT": "0.25rem","lg": "0.5rem","xl": "0.75rem","full": "9999px" },
-      "spacing": { "lg": "24px","base": "16px","xxl": "48px","xl": "32px" },
-      "fontFamily": { "body-lg": ["Pretendard Variable","Pretendard","sans-serif"],"display-lg": ["Pretendard Variable","Pretendard","sans-serif"],"body-md": ["Pretendard Variable","Pretendard","sans-serif"],"label-sm": ["Pretendard Variable","Pretendard","sans-serif"],"heading-lg": ["Pretendard Variable","Pretendard","sans-serif"],"display-hero": ["Pretendard Variable","Pretendard","sans-serif"],"heading-md": ["Pretendard Variable","Pretendard","sans-serif"] },
-      "fontSize": { "body-lg": ["16px",{"lineHeight":"24px","fontWeight":"400"}],"display-lg": ["26px",{"lineHeight":"36px","fontWeight":"700"}],"body-md": ["14px",{"lineHeight":"22px","fontWeight":"400"}],"label-sm": ["12px",{"lineHeight":"16px","fontWeight":"500"}],"heading-lg": ["22px",{"lineHeight":"30px","fontWeight":"700"}],"display-hero": ["30px",{"lineHeight":"40px","fontWeight":"700"}],"heading-md": ["20px",{"lineHeight":"28px","fontWeight":"600"}] }
-    }
-  }
-}
-</script>
 <style>
 body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; background-color: #07070a; }
 .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; display: inline-block; vertical-align: middle; }
@@ -70,17 +34,27 @@ body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; ba
   gtag('config', 'G-KSG94WDMWQ');
 </script>
 <script>
-  !function(f,b,e,v,n,t,s)
-  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-  n.queue=[];t=b.createElement(e);t.async=!0;
-  t.src=v;s=b.getElementsByTagName(e)[0];
-  s.parentNode.insertBefore(t,s)}(window, document,'script',
-  'https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init', '1693008282444003');
-  fbq('track', 'PageView');
-</script>
+      !function(f,b,e,v,n){
+        if(f.fbq)return;
+        n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
+        var loaded=false;
+        function loadFb(){
+          if(loaded)return;loaded=true;
+          var t=b.createElement(e);t.async=!0;t.src=v;
+          var s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s);
+        }
+        fbq('init','1693008282444003');
+        fbq('track','PageView');
+        ['pointerdown','keydown','scroll','touchstart'].forEach(function(ev){
+          f.addEventListener(ev,loadFb,{once:true,passive:true});
+        });
+        f.addEventListener('load',function(){
+          if('requestIdleCallback' in f){f.requestIdleCallback(loadFb,{timeout:3500});}
+          else{setTimeout(loadFb,3500);}
+        },{once:true});
+      }(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    </script>
 </head>
 <body class="bg-canvas text-on-surface">
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1693008282444003&ev=PageView&noscript=1" /></noscript>
@@ -95,8 +69,10 @@ body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; ba
     </a>
     <div class="hidden md:flex items-center gap-xl">
       <a class="text-grey-600 font-medium hover:text-primary transition-colors" href="/">홈페이지</a>
+      <a class="text-grey-600 font-medium hover:text-primary transition-colors" href="/about">소개</a>
       <a class="text-primary font-bold border-b-2 border-primary pb-1" href="/news">AI 뉴스 &amp; 팁</a>
-      <a class="text-grey-600 font-medium hover:text-primary transition-colors" href="/admin.html">관리자</a>
+      <a class="text-grey-600 font-medium hover:text-primary transition-colors" href="/authors/admin-park/">운영자 소개</a>
+      <a class="text-grey-600 font-medium hover:text-primary transition-colors" href="/contact">문의</a>
     </div>
   </nav>
 </header>
@@ -128,6 +104,12 @@ body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; ba
     <p class="font-body-md text-body-md text-grey-600">&copy; 2026 중개사 AI 클럽. Co-Build · Share · Synergize. 모든 문서 자료는 정예 크루 독점적 자산입니다.</p>
     <p class="font-label-sm text-label-sm text-grey-700">본 사이트는 방문 분석을 위해 Google Analytics와 Meta 픽셀(쿠키)을 사용합니다.</p>
   </div>
+  <div class="flex gap-lg flex-wrap justify-center text-sm">
+    <a class="text-grey-600 hover:text-primary transition-colors" href="/about">소개</a>
+    <a class="text-grey-600 hover:text-primary transition-colors" href="/authors/admin-park/">운영자 소개</a>
+    <a class="text-grey-600 hover:text-primary transition-colors" href="/contact">문의</a>
+    <a class="text-grey-600 hover:text-primary transition-colors font-medium" href="/privacy">개인정보처리방침</a>
+  </div>
 </footer>
 
 <div class="fixed bottom-0 left-0 right-0 bg-canvas/90 backdrop-blur-md border-t border-border flex md:hidden justify-around items-center h-16 z-50">
@@ -137,8 +119,8 @@ body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; ba
   <a class="flex flex-col items-center gap-1 text-primary font-bold min-w-[44px] min-h-[44px] justify-center" href="/news">
     <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">newspaper</span><span class="text-[10px]">소식</span>
   </a>
-  <a class="flex flex-col items-center gap-1 text-grey-600 min-w-[44px] min-h-[44px] justify-center" href="/admin.html">
-    <span class="material-symbols-outlined">person</span><span class="text-[10px]">관리</span>
+  <a class="flex flex-col items-center gap-1 text-grey-600 min-w-[44px] min-h-[44px] justify-center" href="/authors/admin-park/">
+    <span class="material-symbols-outlined">person</span><span class="text-[10px]">운영자</span>
   </a>
 </div>
 
@@ -166,47 +148,108 @@ async function init() {
   }
   canonical.href = `https://realtor-aiclub-rosy.vercel.app/news/${post.id}`;
   const categoryColor = getCategoryColor(post.category);
+  const modifiedDateLabel = String(post.dateModified || post.updatedAt || post.date || '').trim();
 
   container.innerHTML = `
-    <div class="mb-6 flex items-center gap-3">
+    <div class="mb-6 flex flex-wrap items-center gap-3">
       <span class="px-2.5 py-0.5 rounded-full font-label-sm text-[11px] font-bold ${categoryColor}">${escapeHtml(post.category||'')}</span>
-      <span class="text-muted font-label-sm text-xs">${escapeHtml(post.date||'')}</span>
+      <time datetime="${escapeHtml(post.date||'')}" class="text-muted font-label-sm text-xs">작성일: ${escapeHtml(post.date||'')}</time>
+      ${modifiedDateLabel ? `<span class="text-grey-700 text-xs">·</span><time datetime="${escapeHtml(modifiedDateLabel)}" class="text-primary font-label-sm text-xs font-medium">최종 수정일: ${escapeHtml(modifiedDateLabel)}</time>` : ''}
+      <span class="text-grey-700 text-xs">·</span>
+      <a href="/authors/admin-park/" class="text-xs font-medium text-on-surface hover:text-primary no-underline">작성자: <strong>코중사</strong> (현업 6년차 공인중개사)</a>
     </div>
     <h1 class="font-display-hero text-2xl md:text-3xl text-on-surface mb-6 leading-snug font-bold">${escapeHtml(post.title||'')}</h1>
     <hr class="border-border mb-8">
     <div class="prose-content font-body-lg text-body-lg text-on-surface leading-relaxed">${renderMarkdown(post.content||'')}</div>
+    ${typeof buildAuthorBioHtml === 'function' ? buildAuthorBioHtml() : ''}
+    ${typeof buildRelatedPostsHtml === 'function' ? buildRelatedPostsHtml(post, posts) : ''}
     ${buildCourseCtaHtml(post.id)}
   `;
 
   const videoId = extractYoutubeId(post);
-  const thumbUrl = videoId ? `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg` : '';
-  const summary = markdownToText(post.content || '').slice(0, 160);
+  const thumbUrl = post.thumbnailUrl
+    ? post.thumbnailUrl
+    : (videoId ? `https://i.ytimg.com/vi/${videoId}/sddefault.jpg` : 'https://realtor-aiclub-rosy.vercel.app/og-image.png');
+  const summary = typeof buildMetaDescription === 'function' ? buildMetaDescription(post) : (post.description || markdownToText(post.content || '').slice(0, 120));
   const isoDate = /^\d{4}-\d{2}-\d{2}$/.test(String(post.date || '').trim())
     ? `${String(post.date).trim()}T09:00:00+09:00`
     : (post.date || new Date().toISOString());
+  const rawModified = String(post.dateModified || post.updatedAt || '').trim();
+  const isoModifiedDate = /^\d{4}-\d{2}-\d{2}$/.test(rawModified)
+    ? `${rawModified}T09:00:00+09:00`
+    : (rawModified || isoDate);
   const blogPosting = {
     "@type": "BlogPosting",
     "headline": post.title,
     "datePublished": isoDate,
+    "dateModified": isoModifiedDate,
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": canonical.href
     },
     "author": {
-      "@type": "Organization",
-      "name": "중개사 AI 클럽",
-      "url": "https://realtor-aiclub-rosy.vercel.app"
+      "@type": "Person",
+      "@id": "https://realtor-aiclub-rosy.vercel.app/authors/admin-park/#person",
+      "name": "코중사",
+      "jobTitle": "현업 6년차 공인중개사 · 중개사 AI 클럽 운영자",
+      "url": "https://realtor-aiclub-rosy.vercel.app/authors/admin-park/",
+      "sameAs": [
+        "https://www.youtube.com/channel/UCk6gvijn5opo3eFTrAyG9bA",
+        "https://cafe.naver.com/airealtor",
+        "https://cojungsa.liveklass.com/classes/317917",
+        "https://blog.naver.com/masuguri",
+        "https://www.threads.com/@coding_x_realtor",
+        "https://open.kakao.com/o/gNO9I4Jh"
+      ]
     },
     "publisher": {
       "@type": "Organization",
+      "@id": "https://realtor-aiclub-rosy.vercel.app/#organization",
       "name": "중개사 AI 클럽",
-      "url": "https://realtor-aiclub-rosy.vercel.app"
+      "url": "https://realtor-aiclub-rosy.vercel.app",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://realtor-aiclub-rosy.vercel.app/logo.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://www.youtube.com/channel/UCk6gvijn5opo3eFTrAyG9bA",
+        "https://cafe.naver.com/airealtor",
+        "https://cojungsa.liveklass.com/classes/317917",
+        "https://blog.naver.com/masuguri",
+        "https://www.threads.com/@coding_x_realtor",
+        "https://open.kakao.com/o/gNO9I4Jh"
+      ]
     },
     "description": summary,
     "articleBody": markdownToText(post.content || '')
   };
   if (thumbUrl) blogPosting.image = thumbUrl;
-  const graph = [blogPosting];
+  const breadcrumbList = {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "홈",
+        "item": "https://realtor-aiclub-rosy.vercel.app/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "AI 뉴스 & 팁",
+        "item": "https://realtor-aiclub-rosy.vercel.app/news"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": post.title,
+        "item": canonical.href
+      }
+    ]
+  };
+  const graph = [blogPosting, breadcrumbList];
   if (videoId) {
     graph.push({
       "@type": "VideoObject",
@@ -235,7 +278,7 @@ async function init() {
     const actions = document.getElementById('admin-actions');
     actions.classList.remove('hidden');
     actions.classList.add('flex');
-    document.getElementById('edit-btn').onclick = () => location.href = `/news-write.html?id=${post.id}`;
+    document.getElementById('edit-btn').onclick = () => location.href = `/news-write?id=${post.id}`;
     document.getElementById('delete-btn').onclick = async () => {
       if (!confirm('이 게시글을 삭제하시겠습니까?')) return;
       document.getElementById('delete-btn').disabled = true;

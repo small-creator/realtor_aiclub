@@ -4,31 +4,40 @@ Disallow: /admin
 Disallow: /admin.html
 Disallow: /news-write
 Disallow: /news-write.html
-Disallow: /private-user-data/
 
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /admin
+Disallow: /admin.html
 Disallow: /news-write
-Disallow: /private-user-data/
+Disallow: /news-write.html
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /admin
+Disallow: /admin.html
 Disallow: /news-write
+Disallow: /news-write.html
 
 User-agent: Google-Extended
 Allow: /
 Disallow: /admin
+Disallow: /admin.html
 Disallow: /news-write
+Disallow: /news-write.html
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /admin
+Disallow: /admin.html
 Disallow: /news-write
+Disallow: /news-write.html
 
 User-agent: GPTBot
-Disallow: /raw-databases/
-Disallow: /unverified-internal-reports/
+Allow: /
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /news-write
+Disallow: /news-write.html
 
 Sitemap: https://realtor-aiclub-rosy.vercel.app/sitemap.xml
