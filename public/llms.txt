@@ -4,8 +4,8 @@
 
 ## Core Documentation
 - [Introduction](https://realtor-aiclub-rosy.vercel.app/) → [intro.md](https://realtor-aiclub-rosy.vercel.app/docs/intro.md): Core platform overview, objectives, and value propositions of Realtor AI Club.
-- [Curriculum](https://realtor-aiclub-rosy.vercel.app/#vibe-playground) → [curriculum.md](https://realtor-aiclub-rosy.vercel.app/docs/curriculum.md): The official 3-step Vibe Coding education curriculum and simulator details.
-- [Program Vault](https://realtor-aiclub-rosy.vercel.app/#vault) → [vault.md](https://realtor-aiclub-rosy.vercel.app/docs/vault.md): Comprehensive inventory of functional real estate automation programs in the Secret Vault.
+- [Curriculum](https://realtor-aiclub-rosy.vercel.app/#vibe-playground) → [curriculum.md](https://realtor-aiclub-rosy.vercel.app/docs/curriculum.md): Official 7-section, 42-lesson VOD All-in-One curriculum (4h 34m, 150-day access) and simulator details.
+- [Program Vault](https://realtor-aiclub-rosy.vercel.app/#vault) → [vault.md](https://realtor-aiclub-rosy.vercel.app/docs/vault.md): Comprehensive continuously growing inventory of 40+ real estate automation programs shared in the Secret Vault.
 - [Joining Guide](https://realtor-aiclub-rosy.vercel.app/#how-to-join) → [join.md](https://realtor-aiclub-rosy.vercel.app/docs/join.md): Admission criteria, regular VOD course track (https://realtor-aiclub-rosy.vercel.app/#join), and freepass track guidelines.
 - [Q&A & AI News Board](https://realtor-aiclub-rosy.vercel.app/news) → [board-qa.md](https://realtor-aiclub-rosy.vercel.app/docs/board-qa.md): Practical AI automation insights, GEO marketing guides, and technical Q&A logs.
 - [Author Profile (코중사)](https://realtor-aiclub-rosy.vercel.app/authors/admin-park): Author bio, 6-year licensed realtor credentials, YouTube (코중사), blog, Threads, and community links.

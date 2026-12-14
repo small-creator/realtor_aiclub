@@ -683,10 +683,11 @@ ${smsInputs.agentName}입니다.
             <span>중개사 AI 클럽</span>
           </a>
           <nav className="impressive-nav-links" aria-label="주요 메뉴">
-            <a href="#why" className="impressive-nav-link">왜 AI 클럽인가</a>
+            <a href="#quick-guide" className="impressive-nav-link">한눈에 보기</a>
             <a href="#vault" className="impressive-nav-link">비밀창고</a>
-            <a href="#vibe-playground" className="impressive-nav-link">바이브 코딩</a>
-            <a href="/news" className="impressive-nav-link">AI 실무 인사이트</a>
+            <a href="#how-to-join" className="impressive-nav-link">합류 방법</a>
+            <a href="#faq" className="impressive-nav-link">자주 묻는 질문</a>
+            <a href="/news" className="impressive-nav-link">실무 가이드</a>
           </nav>
           <a href="#join" className="cta-button">
             크루 합류하기
@@ -738,12 +739,12 @@ ${smsInputs.agentName}입니다.
               </h1>
 
               <p className={`impressive-subheading ${heroEntered ? 'is-in' : ''}`}>
-                코딩 없이 채팅으로 실무 자동화 도구를 직접 만들고 무제한 공유합니다.
+                코딩 없이 AI로 내 업무 프로그램을 만드는 법을 배우고, 현업 중개사들이 만든 수십 종의 실무 프로그램(계속 추가 중)도 무제한 받아 씁니다.
               </p>
 
               <div className={`impressive-actions ${heroEntered ? 'is-in' : ''}`}>
                 <a href="#join" className="cta-button cta-button--lg">
-                  <span>정식 멤버 참가하기</span>
+                  <span>정규과정 · 멤버 합류하기</span>
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </a>
                 <a href="#vault" className="impressive-btn-glass liquid-glass">
@@ -754,11 +755,49 @@ ${smsInputs.agentName}입니다.
 
             <div className={`impressive-bottom-tag-wrap ${heroEntered ? 'is-in' : ''}`}>
               <div className="impressive-bottom-tag liquid-glass">
-                <span><strong>88.5%</strong> 프로그램 개발 성공률</span>
+                <span><strong>40종+</strong> 계속 늘어나는 실무 프로그램</span>
                 <span className="impressive-tag-dot" aria-hidden="true">·</span>
-                <span><strong>30초</strong> 일일 매물 분석·가공</span>
+                <span><strong>블로그 · 매물 · 고객관리</strong> 전부 포함</span>
                 <span className="impressive-tag-dot" aria-hidden="true">·</span>
-                <span><strong>95%</strong> 반복 실무 시간 단축</span>
+                <span><strong>코딩 0%</strong> 채팅으로 제작</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="quick-guide" className="section-band--well">
+          <div className="container">
+            <div className="split-header">
+              <h2 className="section-title">처음 오셨나요? 10초 만에 핵심만 정리해 드립니다</h2>
+              <p className="section-desc">
+                <strong>“이미 만들어진 프로그램을 받아 쓰는 곳인가요, 아니면 만드는 법을 배우는 곳인가요?”</strong><br />
+                정답은 <strong>둘 다입니다.</strong> 초보자도 아래 3단계 순서로 바로 시작하실 수 있습니다.
+              </p>
+            </div>
+
+            <div className="quick-steps-grid">
+              <div className="quick-step-card">
+                <span className="quick-step-badge">STEP 1 · 배우기 (42강 VOD)</span>
+                <h3 className="master-title">채팅으로 프로그램 만드는 법을 배웁니다</h3>
+                <p className="master-desc">
+                  코딩을 배우지 않습니다. <strong>총 7개 섹션 · 42강 VOD(150일 수강)</strong>를 따라 AI에게 채팅으로 업무를 지시해 <strong>매물 수집·광고 업데이트·블로그·매물장</strong>을 직접 만드는 원리를 익힙니다.
+                </p>
+              </div>
+
+              <div className="quick-step-card">
+                <span className="quick-step-badge">STEP 2 · 바로 쓰기</span>
+                <h3 className="master-title">내 프로그램 1개 공유 후 비밀창고를 씁니다</h3>
+                <p className="master-desc">
+                  강의를 따라 만든 <strong>내 프로그램 1개를 클럽에 공유(기한 제한 없음)</strong>해 정예 크루가 되면, 동료 중개사들이 검증한 <strong>40종 이상의 완성 프로그램</strong>(블로그·매물관리·고객관리·공적장부 · 계속 추가 중)을 소스코드까지 무제한 다운로드합니다.
+                </p>
+              </div>
+
+              <div className="quick-step-card">
+                <span className="quick-step-badge">STEP 3 · 고쳐 쓰기</span>
+                <h3 className="master-title">내 사무실 방식에 맞게 고쳐 평생 씁니다</h3>
+                <p className="master-desc">
+                  매달 유료 구독료를 내지 않습니다. 강의에서 배운 원리로 비밀창고 프로그램들을 우리 동네 단지명과 사무실 양식에 맞게 자유롭게 수정·조합하고, 막히는 부분은 전용 커뮤니티에서 함께 해결합니다.
+                </p>
               </div>
             </div>
           </div>
@@ -767,31 +806,31 @@ ${smsInputs.agentName}입니다.
         <section id="why" className="section-band">
           <div className="container">
             <div className="split-header">
-              <h2 className="section-title">왜 중개사 AI 클럽이어야만 할까요?</h2>
+              <h2 className="section-title">왜 많은 중개사님들이 AI 앞에서 막막해할까요?</h2>
               <p className="section-desc">
-                중개사 AI 클럽은 공인중개사 채팅으로 지시(Vibe Coding)를 통해 부동산 매물 수집, 공적장부 발급, 광고 등록 등 실무 자동화 프로그램을 직접 개발하고 무제한 공유하는 공인중개사 전용 AI 플랫폼입니다.
+                유튜브와 뉴스에서 매일 AI 이야기가 쏟아지지만, 정작 내 중개사무소의 블로그 포스팅·매물관리·고객관리·광고 업무에 당장 써먹을 수 있는 도구를 찾기는 어렵습니다.
               </p>
             </div>
 
             <div className="editorial-rows">
               <div className="editorial-row">
-                <h3 className="pain-title">01. 매물 광고와 마케팅의 비효율</h3>
+                <h3 className="pain-title">01. 끝없는 단순 반복 업무</h3>
                 <p className="pain-desc">
-                  매일 반복되는 단순 매물 등록과 블로그 포스팅에 진이 빠져, 정작 중요한 고객 미팅과 현장 임장 시간이 부족합니다.
+                  매일 네이버 부동산 광고 확인, 블로그 글쓰기, 고객 일정 안내, 공적장부 발급에 시간을 다 써서 정작 중요한 손님 상담과 현장 임장 시간이 부족합니다.
                 </p>
               </div>
 
               <div className="editorial-row">
-                <h3 className="pain-title">02. 내 업무와 겉도는 AI 도입 장벽</h3>
+                <h3 className="pain-title">02. AI는 써보고 싶은데 어디서부터 시작할지 모름</h3>
                 <p className="pain-desc">
-                  다들 AI, AI 하지만 내 업무 특성에 맞추어 실제로 적용할 방법이 막막합니다.
+                  챗GPT에 질문 몇 번 해보는 것 외에, 실제로 내 컴퓨터에서 클릭 한 번으로 업무를 끝내 주는 자동화 도구를 어떻게 세팅해야 할지 막막합니다.
                 </p>
               </div>
 
               <div className="editorial-row">
-                <h3 className="pain-title">03. 현업 적용이 어려운 이론 위주 강의</h3>
+                <h3 className="pain-title">03. 듣고 나면 남는 게 없는 이론 위주 강의</h3>
                 <p className="pain-desc">
-                  비싼 AI 강의와 프롬프트 강좌를 들었지만, 실제 내 업무를 덜어주는 나만의 자동화 도구는 하나도 얻지 못했습니다.
+                  비싼 강의를 들어도 내 사무실에서 당장 돌릴 프로그램이 하나도 남지 않습니다. 중개사 AI 클럽은 수강 후 <strong>내 도구와 비밀창고 실무 프로그램들</strong>이 바로 손에 남습니다.
                 </p>
               </div>
             </div>
@@ -800,65 +839,34 @@ ${smsInputs.agentName}입니다.
               <table className="compare-table">
                 <thead>
                   <tr>
-                    <th>업무 구분</th>
-                    <th>기존 수동 방식</th>
-                    <th>AI 자동화 방식</th>
+                    <th>중개 실무 항목</th>
+                    <th>기존 수작업 방식</th>
+                    <th>중개사 AI 클럽 도입 후</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td><strong>매물 수집 및 동향 분석</strong></td>
-                    <td>매일 1시간 이상 소요 (직접 검색 및 엑셀 수동 정리)</td>
-                    <td><strong className="compare-win">단 30초 완성</strong> (네이버 부동산 매물 엑셀 수집기 작동)</td>
+                    <td><strong>매물 수집 및 시세 정리</strong></td>
+                    <td>매일 1시간 이상 직접 검색하고 엑셀에 수동 입력</td>
+                    <td><strong className="compare-win">30초 완성</strong> (원하는 단지 매물 자동 수집·엑셀 정리)</td>
                   </tr>
                   <tr>
-                    <td><strong>블로그 마케팅 자동화</strong></td>
-                    <td>매물 정보 기획, 원고 작성, 썸네일 제작 등 최소 1시간 이상</td>
-                    <td><strong className="compare-win">5분 완성</strong> (매물 번호만 넣고 AI 작성 및 임시 저장)</td>
+                    <td><strong>네이버 블로그 포스팅</strong></td>
+                    <td>매물 정리, 글 작성, 썸네일 이미지 제작에 최소 1시간</td>
+                    <td><strong className="compare-win">5분 완성</strong> (매물 정보만 넣으면 원고·썸네일·등록 자동화)</td>
                   </tr>
                   <tr>
-                    <td><strong>매물광고 자동화</strong></td>
-                    <td>CP사, 블로그, 당근 등 플랫폼마다 개별 등록 (2시간)</td>
-                    <td><strong className="compare-win">5분 이내 완료</strong> (매물광고 신규 및 재등록 자동화)</td>
+                    <td><strong>고객관리 · 매물관리</strong></td>
+                    <td>수첩·엑셀에 흩어져 외근 중 확인 불가, 일정 문자 누락</td>
+                    <td><strong className="compare-win">구독료 0원 자동화</strong> (모바일 매물장 · 통화녹음 고객 DB · 알림톡 자동발송)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>공적장부 · 광고 관리</strong></td>
+                    <td>정부24·등기소 개별 발급 및 광고 순위 일일이 확인</td>
+                    <td><strong className="compare-win">원클릭 자동화</strong> (공적장부 5종 자동 발급 · 광고 순위 및 재등록 자동화)</td>
                   </tr>
                 </tbody>
               </table>
-            </div>
-          </div>
-        </section>
-
-        <section id="what-we-do" className="section-band--well">
-          <div className="container">
-            <div className="split-header">
-              <h2 className="section-title">중개사 AI 클럽은 무엇을 하는 곳인가요?</h2>
-              <p className="section-desc">
-                현업 공인중개사가 실무를 간소화할 중개업 자동화 프로그램을 개발하고 공유하는 지식 협력 생태계입니다.
-              </p>
-            </div>
-
-            <div className="bento-well-grid">
-              <div className="bento-well-card">
-                <h3 className="master-title">01. 공인중개사 자동화 도구 직접 구축</h3>
-                <p className="master-desc">
-                  프로그래밍 지식이 없어도 인공지능 비서에게 자연어로 중개 업무 프로세스를 지시하여 네이버 부동산 수집기, 매물 자동 업로더 등 실무 자동화 프로그램을 100% 직접 바이브 코딩으로 구현할 수 있습니다.
-                </p>
-              </div>
-
-              <div className="bento-well-card">
-                <h3 className="master-title">02. 부동산 자동화 툴 무제한 상호 공유</h3>
-                <p className="master-desc">
-                  공인중개사가 제작한 실무용 도구 1개 이상을 공유 목록에 등록하면, 동료 크루들이 개발한 다양한 자동화 도구(등기부등본 발급기, 텔레그램 급매 알림봇 등)를 제한 없이 업무용 PC에 장착해 활용할 수 있습니다.
-                </p>
-              </div>
-
-              <div className="bento-well-card bento-well-card--wide">
-                <div>
-                  <h3 className="master-title">03. 기술적 병목의 집단지성 해결</h3>
-                </div>
-                <p className="master-desc">
-                  독학하는 과정에서 만나는 각종 시스템 오류나 요청 차단 문제를 크루 전용 커뮤니티 공간에 업로드하여 동료 공인중개사들과 협력해 디버깅 솔루션을 빠르게 도출합니다. 서로의 기술적 병목을 같이 고민하고 완성된 도구를 아낌없이 공유합니다.
-                </p>
-              </div>
             </div>
           </div>
         </section>
@@ -867,9 +875,12 @@ ${smsInputs.agentName}입니다.
           <div className="container flex-col gap-8">
             <div className="vault-head-row">
               <div>
-                <h2 className="section-title">부동산 자동화 프로그램 비밀 창고</h2>
+                <h2 className="section-title">이미 만들어져 있는 실무 프로그램 (비밀창고)</h2>
                 <p className="section-desc" style={{ marginTop: '12px' }}>
-                  내가 만든 무기 1개를 기부하면, 현업에서 매일 사용 중인 정교한 자동화 툴을 무제한 가져와 내 비즈니스에 적용할 수 있습니다.
+                  네이버 부동산뿐만 아니라 <strong>블로그 자동 포스팅, 고객관리(CRM), 매물관리, 공적서류 발급</strong>까지 현재 <strong>40종 이상의 실무 자동화 프로그램이 등록되어 있으며 계속 늘어나고 있습니다.</strong> 정규 VOD를 따라 만든 프로그램 1개를 공유(기한 제한 없음)하거나 프리패스 트랙으로 정예 크루가 되면 비밀창고 전체를 소스코드까지 무제한 다운로드해 내 업무에 맞게 고쳐 쓸 수 있습니다.
+                </p>
+                <p className="vault-count-note">
+                  현재 40종+ 운영 중 (지속 업데이트) · 아래는 카테고리별 대표 프로그램 미리보기입니다
                 </p>
               </div>
 
@@ -972,41 +983,43 @@ ${smsInputs.agentName}입니다.
         <section id="how-to-join" className="section-band--elevated">
           <div className="container">
             <div className="split-header">
-              <h2 className="section-title">중개사 AI 클럽 합류 방법</h2>
+              <h2 className="section-title">중개사 AI 클럽 합류 방법 (2가지 중 선택)</h2>
               <p className="section-desc">
-                철저한 <strong>인증제 폐쇄형 플랫폼</strong>으로 운영됩니다. 중개사님의 현재 상황에 알맞은 트랙을 선택해 주세요.
+                <strong>AI·코딩이 처음이신 분은 1번 '정규 교육 과정'</strong>으로 시작하시면 됩니다. 이미 직접 만든 자동화 도구가 있는 분은 2번 '프리패스 트랙'으로도 합류하실 수 있습니다.
               </p>
             </div>
 
             <div className="track-grid">
               <div className="track-panel-primary">
                 <div className="flex-col gap-3">
-                  <h3 className="master-title">정규 교육 과정</h3>
+                  <span className="quick-step-badge">초보자 추천</span>
+                  <h3 className="master-title">1. 정규 VOD 올인원 (7개 섹션 · 42강)</h3>
                   <p className="master-desc">
-                    채팅으로 AI에게 개발 지시를 내려 실무 자동화 프로그램을 내 손으로 100% 직접 개발하고 완성하는 밀착 집중 트랙입니다.
+                    코딩을 전혀 몰라도 괜찮습니다. <strong>총 42강 VOD(4시간 34분 · 150일 수강)</strong>와 실습 프롬프트로 내 업무 도구를 직접 만들고, 중개사 AI 클럽 크루로 합류합니다. 만든 프로그램 1개를 공유(기한 제한 없음)하면 정예 크루로 등업되어 <strong>비밀창고 전체 프로그램(계속 추가 중)</strong>을 소스코드까지 무제한 이용합니다.
                   </p>
                 </div>
                 <button
                   onClick={() => setShowCurriculumModal(true)}
                   className="cta-button cta-button--block"
                 >
-                  <span>커리큘럼 확인하기</span>
+                  <span>전체 7개 섹션 · 42강 커리큘럼 보기</span>
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </button>
               </div>
 
               <div className="track-panel-secondary">
                 <div className="flex-col gap-3">
-                  <h3 className="master-title">프리패스 트랙</h3>
+                  <span className="quick-step-badge quick-step-badge--muted">직접 만든 도구가 있는 분</span>
+                  <h3 className="master-title">2. 프리패스 트랙 (도구 1개 공유)</h3>
                   <p className="master-desc">
-                    이미 제작하여 실무에 사용 중인 본인의 자동화 툴 1개 이상을 공유(기여)하고, 교육 수강 없이 즉각 비밀 창고 전체를 이용하는 트랙입니다.
+                    이미 직접 만들어 현업에서 쓰고 있는 본인만의 자동화 프로그램 1개 이상을 공유해 주시면, 별도 강의 수강 없이 즉시 정예 크루로 합류해 <strong>비밀창고 전체 프로그램(계속 추가 중)</strong>을 함께 이용하실 수 있습니다.
                   </p>
                 </div>
                 <button
                   onClick={() => setShowQuizModal(true)}
                   className="secondary-button cta-button--block"
                 >
-                  <span>합격 가능성 진단하기</span>
+                  <span>프리패스 가능 여부 확인하기</span>
                   <Search className="w-4 h-4" aria-hidden="true" />
                 </button>
               </div>
@@ -1017,25 +1030,25 @@ ${smsInputs.agentName}입니다.
                 <thead>
                   <tr>
                     <th>항목</th>
-                    <th>정규 교육 과정</th>
-                    <th>프리패스 트랙</th>
+                    <th>1. 정규 VOD 올인원 (초보자 추천)</th>
+                    <th>2. 프리패스 트랙</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
                     <td><strong>추천 대상</strong></td>
-                    <td>코딩 왕초보 및 직접 내 프로그램을 기획하고 구현하고 싶은 중개사</td>
-                    <td>이미 개발해서 현업에 사용 중인 본인만의 자동화 도구가 있는 능력자</td>
+                    <td>AI·코딩이 처음이지만 내 사무실 업무를 자동화하고 싶은 공인중개사</td>
+                    <td>이미 직접 만들어 실무에 사용 중인 자동화 프로그램이 있는 중개사</td>
                   </tr>
                   <tr>
-                    <td><strong>참여 조건</strong></td>
-                    <td>공식 정규 교육 수강 및 과정 완수</td>
-                    <td>공유 가능한 고유의 자동화 프로그램 1개 기부</td>
+                    <td><strong>구성 및 조건</strong></td>
+                    <td>7개 섹션 · 42강 VOD(150일 수강) + 실습 프롬프트 · 내 프로그램 1개 공유 시 정예 크루 등업</td>
+                    <td>공유 가능한 본인 제작 자동화 프로그램 1개 기여</td>
                   </tr>
                   <tr>
-                    <td><strong>주요 혜택</strong></td>
-                    <td>기초 교육 + AI 설계 코칭 + 비밀 창고 무제한 이용</td>
-                    <td>교육 수강 없이 비밀 창고 데이터 및 공유 프로그램 즉시 이용</td>
+                    <td><strong>받는 혜택</strong></td>
+                    <td>42강 VOD + 크루 합류 + <strong>정예 크루 등업 시 비밀창고 전체 소스코드 무제한 이용</strong></td>
+                    <td>강의 수강 없이 <strong>정예 크루 즉시 합류 및 비밀창고 전체 무제한 이용</strong></td>
                   </tr>
                 </tbody>
               </table>
@@ -1046,9 +1059,9 @@ ${smsInputs.agentName}입니다.
         <section id="vibe-playground" className="section-band">
           <div className="container flex-col gap-8">
             <div className="split-header">
-              <h2 className="section-title">정규과정 바이브 코딩 시뮬레이터</h2>
+              <h2 className="section-title">채팅으로 시켜 프로그램 만들기 미리 체험하기</h2>
               <p className="section-desc">
-                만들고자 하는 자동화 지시어를 선택하고 실행을 클릭해 보세요. 동일한 방식(바이브코딩)으로 나만의 중개업 자동화 프로그램을 만듭니다.
+                코딩을 직접 치는 게 아닙니다. 아래처럼 <strong>채팅으로 원하는 업무를 적어 보내면 AI가 실행 프로그램으로 만들어 주는 방식</strong>을 직접 눌러 체험해 보세요.
               </p>
             </div>
 
@@ -1344,68 +1357,104 @@ ${smsInputs.agentName}입니다.
 
               <div className="flex-col gap-6">
                 <div className="section-header" style={{ marginBottom: 0 }}>
-                  <h2 className="section-title">정규과정 핵심 마스터 커리큘럼</h2>
+                  <h2 className="section-title">코딩 몰라도 만드는 중개업 자동화 — 전체 커리큘럼</h2>
                   <p className="section-desc">
-                    코딩 문법을 단 한 줄도 외우지 않습니다. AI에게 역할, 목표, 형식을 지시하여 원하는 실무 프로그램을 100% 온전하게 완성해 냅니다.
+                    총 <strong>7개 섹션 · 42강 VOD (총 4시간 34분 · 150일 수강)</strong> · 실습 프롬프트 및 중개사 AI 클럽 크루 등록 포함. 채팅으로 요청해 내 업무에 꼭 맞는 프로그램을 직접 만들고 고쳐 씁니다.
                   </p>
                 </div>
 
                 <div className="master-footer">
                   <h4 className="master-footer-title">
                     <Bot className="w-5 h-5 dusk-accent" aria-hidden="true" />
-                    바이브 코딩(Vibe Coding)이란 무엇인가요?
+                    강의 목표 및 진행 방식
                   </h4>
                   <p className="master-desc">
-                    개발자가 직접 알고리즘을 한 줄씩 코딩하던 과거를 지나, 중개사는 자연어로 컴퓨터에게 역할(Role), 목표(Goal), 형식(Format)만 지시하고 실제 복잡한 코드는 AI가 빌딩하게 만드는 현대적 개발 기법입니다. 영어 단어 하나 모르는 왕초보도 마우스 클릭과 간단한 단어 매칭만으로 결과물을 뽑아낼 수 있습니다.
+                    대표님이 매일 하는 업무 중 가장 귀찮은 일 하나를 직접 만든 프로그램에 맡기는 것이 목표입니다. 코딩을 배우지 않고 채팅으로 AI에게 지시하는 방식으로, 매물 수집·광고 업데이트·블로그·부동산 홈페이지·매물장까지 처음부터 그대로 따라 만듭니다.
                   </p>
                 </div>
 
                 <div className="timeline">
                   <div className="timeline-content">
                     <h3>
-                      <Search className="w-5 h-5 dusk-accent" aria-hidden="true" />
-                      <span>1강: 웹 정보 수집 및 단순 반복 업무 자동화 실무</span>
+                      <Sparkles className="w-5 h-5 dusk-accent" aria-hidden="true" />
+                      <span>섹션 1. 누구나 쉽게 시작하는 중개업 자동화 첫걸음 (4강)</span>
                     </h3>
-                    <p className="master-desc">
-                      인터넷에 흩어진 수많은 매물 정보를 한 번에 수집하고, 매일 내 마우스와 키보드가 반복하던 매물광고 같은 반복 작업을 컴퓨터가 스스로 대신하게 만듭니다.
-                    </p>
+                    <p className="master-desc">환경 세팅을 한 번에 끝내고, 오류가 나도 혼자 고치는 법까지 익힙니다.</p>
                     <ul className="timeline-list">
-                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" /><strong>네이버 부동산 매물 데이터 수집</strong>: 아파트 단지 또는 지역의 매물 목록 전체(가격, 면적, 층수 등)를 순식간에 깔끔한 엑셀 파일로 추출하는 결과물을 만듭니다.</li>
-                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" /><strong>차단 없는 무제한 매물 크롤링</strong>: 수백 번 수집해도 네이버 시스템으로부터 접근 차단을 당하지 않고 안정적으로 대량 데이터를 가져오는 노하우를 습득합니다.</li>
-                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" /><strong>네이버 블로그 포스팅 자동화</strong>: 네이버블로그에 자동으로 로그인해서 블로그 콘텐츠를 작성하는 스크립트를 구현합니다.</li>
-                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" /><strong>매물 광고 자동화</strong>: 지긋지긋한 매물광고를 자동화하는 프로그램의 설계 로직을 확인합니다.</li>
+                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" />중개업에 AI가 필요한 진짜 이유 · 바이브 코딩과 지시의 기술</li>
+                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" />한 번만 세팅하면 끝나는 최적화 환경 세팅 · 오류 혼자 고치는 법</li>
                     </ul>
                   </div>
 
                   <div className="timeline-content">
                     <h3>
-                      <Bot className="w-5 h-5 dusk-accent-2" aria-hidden="true" />
-                      <span>2강: 나만의 AI 직원 채용 및 단독 프로그램 제작</span>
+                      <Search className="w-5 h-5 dusk-accent" aria-hidden="true" />
+                      <span>섹션 2. 복붙으로 끝내는 네이버 부동산 데이터 수집 (5강)</span>
                     </h3>
-                    <p className="master-desc">
-                      매물 번호만 입력하면 정보 검색부터 디자인, 업로드까지 알아서 끝내는 에이전트 워크플로우를 설계하고, 다른 직원이나 동료도 클릭 한 번으로 쓸 수 있는 실행 파일로 만듭니다.
-                    </p>
+                    <p className="master-desc">특정 단지·주변 단지·지역 매물 엑셀 수집기와 매물광고 순위 조회 프로그램을 만듭니다.</p>
                     <ul className="timeline-list">
-                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" /><strong>매물 번호 한 줄로 블로그 자동 포스팅</strong>: 매물 번호만 쓰면 AI 비서들이 알아서 매물 정보를 수집하고, 콘텐츠를 작성하고, 썸네일과 함께 블로그에 업로드까지 마칩니다.</li>
-                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" /><strong>AI가 추천하는 내 부동산 홈페이지</strong>: AI가 추천하고 인용할 수 있는 나만의 디지털 자산이 되는 내 부동산 홈페이지를 만들고 배포합니다.</li>
-                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" /><strong>생성형 엔진 최적화</strong>: AI 시대의 바뀐 검색 트렌드에 맞추어 내 부동산이 AI가 고객에게 추천해 유입으로 연결되는 구조를 내재화합니다.</li>
-                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" /><strong>원클릭 실행 프로그램(.exe) 변환</strong>: 개발 언어나 코드 프로그램을 켤 필요 없이, 바탕화면에 놓인 아이콘을 더블클릭하는 것만으로 작동하는 윈도우용 실행 프로그램을 만들어 냅니다.</li>
+                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" />네이버 부동산 데이터 주문 원리 · 특정 단지/주변 단지/특정 지역 매물 수집기</li>
+                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" />내 매물광고 순위 조회 프로그램 제작</li>
+                    </ul>
+                  </div>
+
+                  <div className="timeline-content">
+                    <h3>
+                      <Send className="w-5 h-5 dusk-accent-2" aria-hidden="true" />
+                      <span>섹션 3. 클릭·타이핑을 나 대신하는 웹브라우저 자동화 (5강)</span>
+                    </h3>
+                    <p className="master-desc">자동 로그인, 블로그 포스팅, 매물광고 업데이트와 매일 정해진 시간 예약 실행까지 구축합니다.</p>
+                    <ul className="timeline-list">
+                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" />셀렉터와 자동 로그인 · 블로그 포스팅 자동화(로그인~임시저장)</li>
+                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" />매물광고 업데이트 자동화 · GitHub Actions 예약 실행 · AI 브라우저 자동화</li>
+                    </ul>
+                  </div>
+
+                  <div className="timeline-content">
+                    <h3>
+                      <Bot className="w-5 h-5 dusk-accent" aria-hidden="true" />
+                      <span>섹션 4. 부동산에 AI 직원 채용하기 (4강)</span>
+                    </h3>
+                    <p className="master-desc">매물번호만 입력하면 스스로 일하는 블로그 매물광고 AI 에이전트와 나만의 에이전트를 만듭니다.</p>
+                    <ul className="timeline-list">
+                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" />스스로 일하는 AI 에이전트 이해 · 쪼개기와 업무 매뉴얼 워크플로우</li>
+                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" />블로그 매물광고 에이전트 및 나만의 커스텀 에이전트 구축</li>
+                    </ul>
+                  </div>
+
+                  <div className="timeline-content">
+                    <h3>
+                      <Laptop className="w-5 h-5 dusk-accent-2" aria-hidden="true" />
+                      <span>섹션 5. 바탕화면에서 실행하고 인터넷에 띄우는 빌드와 배포 (5강)</span>
+                    </h3>
+                    <p className="master-desc">윈도우 단독 실행 파일(.exe), 크롬 확장 프로그램, 내 부동산 홈페이지와 매물장(고객관리)까지 완성합니다.</p>
+                    <ul className="timeline-list">
+                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" />바탕화면 더블클릭 실행 파일(.exe) · 크롬 확장 프로그램 빌드</li>
+                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" />AI가 추천하는 부동산 홈페이지 제작 · 내 업무 최적화 매물장 프로그램 제작</li>
                     </ul>
                   </div>
 
                   <div className="timeline-content">
                     <h3>
                       <Wrench className="w-5 h-5 dusk-accent" aria-hidden="true" />
-                      <span>3강: 나만의 맞춤형 중개 업무 자동화 프로그램 설계 및 시연</span>
+                      <span>섹션 6. 커스텀 프로그램 개발 노하우 &amp; 중개업 AI 활용의 본질 (5강)</span>
                     </h3>
-                    <p className="master-desc">
-                      2강까지 습득한 기술을 바탕으로 수강생들이 기획한 중개업 자동화 아이디어를 실제 프로그램으로 구현하기 위해 설계 프로세스를 컨설팅받고 작동 모델을 직접 눈으로 확인합니다.
-                    </p>
+                    <p className="master-desc">내 업무에 필요한 프로그램을 AI와 기획(PRD)하고 모듈화해 평생 응용하는 방법을 다룹니다.</p>
                     <ul className="timeline-list">
-                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" /><strong>중개업 자동화 프로그램 수요 조사</strong>: 수강생들이 현업에서 직접 자동화하고 싶은 개별 업무(수집, 알림 등)를 발굴하고 검토하는 세션입니다.</li>
-                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" /><strong>자연어 지시 및 상세 설계 프로세스</strong>: 기획안을 바탕으로 AI 비서들에게 역할, 목표, 형식을 어떻게 하달하고 프로그램을 구성할지 설계 단계를 학습합니다.</li>
-                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" /><strong>구현 가능성 컨설팅</strong>: 제안한 자동화 도구의 구현 가능성과 예상되는 허들(차단, 데이터 매칭 등)을 짚고 최적의 대안을 코칭받습니다.</li>
-                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" /><strong>핵심 자동화 프로그램 실물 라이브 시연</strong>: 수요조사에서 선정된 실제 중개업 자동화 시나리오를 바탕으로 직접 동작하는 프로그램 구현 과정을 시연합니다.</li>
+                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" />문제에서 시작하는 역발상 학습법 · AI 인터뷰 기법으로 기획서(PRD) 작성</li>
+                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" />프롬프트 아카이빙·모듈화 · 플랜모드/스킬/플러그인 활용 · 번 시간 활용 전략</li>
+                    </ul>
+                  </div>
+
+                  <div className="timeline-content">
+                    <h3>
+                      <Layers className="w-5 h-5 dusk-accent-2" aria-hidden="true" />
+                      <span>섹션 7. 중개사들이 신청한 커스텀 프로그램 만들기 (14강 · 순차 오픈)</span>
+                    </h3>
+                    <p className="master-desc">현업 중개사 수강생들이 직접 신청한 실전 자동화 프로그램 14종의 제작 과정을 그대로 공개합니다.</p>
+                    <ul className="timeline-list">
+                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" />공공데이터·공시지가 API · 건축물대장 쇼츠 제작 · 대법원 경매·교차로·1층 상가 매물 수집</li>
+                      <li><Check className="w-3.5 h-3.5 dusk-accent inline mr-1.5" aria-hidden="true" />신규 매물 카톡 알리미 · 임대차 만기 알리미 · 카드뉴스 정기발송 · 구글시트 매물광고 자동화</li>
                     </ul>
                   </div>
                 </div>
@@ -1568,7 +1617,7 @@ ${smsInputs.agentName}입니다.
                 </p>
               </div>
               <a href="/news" className="secondary-button">
-                <span>전체 33개 가이드 보기</span>
+                <span>전체 34개 가이드 보기</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </a>
             </div>
@@ -1665,32 +1714,94 @@ ${smsInputs.agentName}입니다.
           </div>
         </section>
 
+        <section id="faq" className="section-band--well">
+          <div className="container">
+            <div className="split-header">
+              <h2 className="section-title">처음 오신 중개사님들이 가장 많이 묻는 질문</h2>
+              <p className="section-desc">
+                AI가 처음이라 헷갈리는 부분들을 쉬운 말로 정리했습니다. 궁금한 항목을 눌러 바로 확인해 보세요.
+              </p>
+            </div>
+
+            <div className="faq-list">
+              <details className="faq-item" open>
+                <summary className="faq-question">
+                  Q1. 이미 만들어진 프로그램을 받아서 바로 쓸 수 있나요, 아니면 만드는 법을 배우는 건가요?
+                </summary>
+                <p className="faq-answer">
+                  <strong>둘 다입니다!</strong> 먼저 <strong>총 7개 섹션 · 42강 정규 VOD(150일 수강)</strong>에서 코딩을 배우지 않고 채팅으로 내 업무 도구를 만드는 법을 익히고, 강의를 따라 만든 내 프로그램 1개를 클럽에 공유(기한 제한 없음)해 정예 크루가 되시면 동료 중개사들이 이미 만들어 검증한 <strong>비밀창고의 수많은 완성 프로그램(계속 추가 중)도 소스코드까지 무제한 다운로드</strong>해 사용하실 수 있습니다.
+                </p>
+              </details>
+
+              <details className="faq-item" open>
+                <summary className="faq-question">
+                  Q2. 네이버 부동산 말고 블로그 포스팅, 고객관리, 매물관리 프로그램도 있나요?
+                </summary>
+                <p className="faq-answer">
+                  <strong>네, 모두 다루고 준비되어 있습니다.</strong> 정규 VOD 커리큘럼에서 직접 <strong>네이버 부동산 매물 수집·광고 순위·업데이트 예약, 블로그 자동 포스팅 AI 직원, 내 부동산 홈페이지, 내 업무 맞춤 매물장(고객관리)</strong>을 만들고, 비밀창고에도 공적장부 발급·임대차 만기 알리미·통화녹음 고객 DB 등 40종 이상의 실무 프로그램이 공유되어 있으며 계속 늘어나고 있습니다.
+                </p>
+              </details>
+
+              <details className="faq-item">
+                <summary className="faq-question">
+                  Q3. 컴퓨터가 익숙하지 않고 코딩은 한 번도 해본 적이 없는데 따라갈 수 있을까요?
+                </summary>
+                <p className="faq-answer">
+                  <strong>네, 실제 64세 수강생도 직접 자동화 프로그램을 만들어 실무에 적용하고 계십니다.</strong> 코딩을 외우는 강의가 아니라 채팅으로 원하는 작업을 설명하는 방식이며, 환경 세팅부터 오류를 혼자 고치는 법, 바탕화면 아이콘 더블클릭으로 실행되는 프로그램 완성까지 42강에 걸쳐 차근차근 안내합니다.
+                </p>
+              </details>
+
+              <details className="faq-item">
+                <summary className="faq-question">
+                  Q4. "프로그램 1개 공유"가 부담스러운데, 초보자도 만들 수 있을까요?
+                </summary>
+                <p className="faq-answer">
+                  <strong>기한 제한이 없고, 강의를 따라 만들기만 해도 충분합니다.</strong> 처음부터 혼자 만드는 것이 아니라 42강 VOD와 실습 프롬프트를 따라 내 사무실에 필요한 프로그램 1개를 완성한 뒤 공유해 주시면 정예 크루로 등업되어 비밀창고 전체 프로그램을 소스코드까지 무제한 이용하실 수 있습니다. 막히는 부분은 1:1 문의와 커뮤니티에서 함께 해결합니다.
+                </p>
+              </details>
+
+              <details className="faq-item">
+                <summary className="faq-question">
+                  Q5. 비밀창고에서 받아온 프로그램들을 내 중개사무실 양식에 맞게 고쳐서 쓸 수도 있나요?
+                </summary>
+                <p className="faq-answer">
+                  <strong>네, 소스코드까지 모두 공유되기 때문에 자유롭게 수정·조합할 수 있습니다.</strong> 강의에서 AI에게 수정을 시키는 원리를 함께 배우므로, 비밀창고의 모든 프로그램을 우리 동네 단지명·내 블로그 스타일·사무실 양식에 맞게 레고 블록처럼 고쳐서 월 구독료 없이 평생 활용하실 수 있습니다.
+                </p>
+              </details>
+            </div>
+          </div>
+        </section>
+
         <section id="join" className="join-section">
           <div className="container join-container">
             <div className="join-vision-header">
               <p className="join-vision-lead">
-                단순한 도구 사용자를 넘어 중개업 자동화를 직접 구현하는
+                만드는 법을 배우고, 계속 늘어나는 비밀창고 실무 프로그램까지 내 것으로 만드는
               </p>
               <h2 className="join-vision-title">
-                AI 활용 공인중개사들의 초격차 생태계 구축
+                코딩 몰라도 만드는 중개업 자동화 VOD 올인원
               </h2>
             </div>
 
             <div className="join-offer-card">
               <div className="join-offer-copy">
-                <span className="join-offer-badge">OFFICIAL VOD COURSE &amp; CREW MEMBERSHIP</span>
-                <h3 className="join-offer-title">중개사AI클럽 정규과정 신청하기</h3>
+                <span className="join-offer-badge">VOD ALL-IN-ONE · 7개 섹션 42강 · 150일 수강</span>
+                <h3 className="join-offer-title">중개사AI클럽 정규 VOD 올인원 신청하기</h3>
                 <p className="join-offer-desc">
-                  지금 바로 중개사AI클럽 정규과정 VOD 강의를 수강하실 수 있습니다. 강의 수강 후 중개사AI클럽에 정예 크루로 합류하실 수 있습니다.
+                  총 7개 섹션 · 42강(4시간 34분) VOD와 실습 프롬프트, 중개사 AI 클럽 크루 등록이 모두 포함됩니다. 내 프로그램 1개 공유(기한 제한 없음)로 정예 크루 등업 시 비밀창고 전체 프로그램(지속 업데이트)을 소스코드까지 무제한 다운로드하실 수 있습니다.
                 </p>
                 <div className="join-offer-perks">
                   <span className="join-offer-perk">
                     <CheckCircle className="w-3.5 h-3.5 dusk-accent" aria-hidden="true" />
-                    실무 자동화 VOD 전 강좌
+                    총 7개 섹션 · 42강 VOD (150일 수강)
                   </span>
                   <span className="join-offer-perk">
                     <CheckCircle className="w-3.5 h-3.5 dusk-accent" aria-hidden="true" />
-                    중개사 AI 클럽 커뮤니티 합류
+                    실습 프롬프트 &amp; 중개사 AI 클럽 크루 등록
+                  </span>
+                  <span className="join-offer-perk">
+                    <CheckCircle className="w-3.5 h-3.5 dusk-accent" aria-hidden="true" />
+                    정예 크루 등업 시 비밀창고 전체 무제한 다운로드
                   </span>
                 </div>
               </div>
