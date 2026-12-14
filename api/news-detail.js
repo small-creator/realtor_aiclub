@@ -190,6 +190,7 @@ function renderMarkdown(src) {
 }
 
 const SERIES_GROUPS = [
+  [6, 34],
   [22, 23, 28, 3],
   [17, 19, 20],
   [9, 10, 12, 29],
