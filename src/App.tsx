@@ -794,9 +794,9 @@ ${smsInputs.agentName}입니다.
 
               <div className="quick-step-card">
                 <span className="quick-step-badge">STEP 3 · 고쳐 쓰기</span>
-                <h3 className="master-title">내 사무실 방식에 맞게 고쳐 평생 씁니다</h3>
+                <h3 className="master-title">내 업무 방식 & 환경에 맞게 고쳐 씁니다</h3>
                 <p className="master-desc">
-                  매달 유료 구독료를 내지 않습니다. 강의에서 배운 원리로 비밀창고 프로그램들을 우리 동네 단지명과 사무실 양식에 맞게 자유롭게 수정·조합하고, 막히는 부분은 전용 커뮤니티에서 함께 해결합니다.
+                  비용을 지불하지 않습니다. 강의에서 배운 원리로 비밀창고 프로그램들을 내 업무 방식과 환경에 맞게 자유롭게 수정·조합해서 사용합니다.
                 </p>
               </div>
             </div>
